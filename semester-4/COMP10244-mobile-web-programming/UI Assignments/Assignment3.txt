@@ -1,0 +1,28 @@
+Research Fitts's Law using online sources (the wikipedia article is a good start, and the top Google search results are great too). Answer the following questions using no more than one page of text (12px font):
+
+- The Lynda.com video suggests several ways that Fitts's law may impact how an interface is designed. What are 5 other ways that Fitts's law could impact how a user interface is designed? (e.g. how buttons are placed)
+
+- For each case above, give a real-world example. The example does not have to be a web application, but provide some kind of a (clickable hyperlink) web source for your example.
+
+1. Grouping Items: Items in the navigation bar should be grouped together create a seamless transition when hovering a pointing device between one item and another. As such, the distance between one menu and another is minimized. A real-world example of this is Facebook (https://www.webfx.com/blog/web-design/improving-usability-with-fitts-law/) 
+
+
+
+2. Prime Pixel: When users land on a website, what they will be looking at is most likely the center of the website. As such, Fitts's law is applied in this case in the sense that if there is a distance between centered elements and other parts of the site, the UX design can be improved because users know what they are expected to do. A perfect example for this is Google Search Engine (https://blog.hubspot.com/marketing/fitts-law)
+
+
+
+3. Corners: Buttons placed in the four corners of desktop screen can reduce the effort made by users to accomplish crucial commands like shutdown, restart and sleep. 
+
+https://blog.hubspot.com/marketing/fitts-law
+
+4. Two-step input: some buttons like Delete can cause severe impact if user accidentally hits it. Thus, it is crucial to create a fail-safe mechanism to prevent such unfortunate events. An example of this is Contact book on iPhone. 
+
+
+https://www.smashingmagazine.com/2012/12/fittss-law-and-user-experience/
+
+5. High-precision input: Some commands on mobile devices like Restart can be sometimes triggered accidentally. To prevent this, Apple has developed a mechanism that forces user to swipe on their screen accurately in order to restart
+
+
+
+

@@ -1,0 +1,110 @@
+<!-- Student Name: Man Vu
+Student Number: 000801665	 
+This file is created by Man Vu and is not available to anyone
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Man Vu - Lab 2</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+        integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous">
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous">
+    </script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous">
+    </script>
+</head>
+
+<body>
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#">Man Vu</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-alternative-markup"
+            aria-controls="navbar-alternative-markup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar-alternative-markup">
+            <div class="navbar-nav">
+                <a class="nav-item nav-link active" href="#services">Services</a>
+                <a class="nav-item nav-link active" href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <div id="services" class="container">
+        <header class="text-center">
+            <h2 class="title heading mb-4 text-400">Software Development Services</h2>
+        </header>
+        <div class="row text-center">
+            <div class="col-12 col-lg-3 col-md-6 col-sm-12">
+                <h3 class="heading mb-3 text-400">Full Stack Development <span class="badge badge-danger">Hot</span>
+                </h3>
+                <p class="text-left description">Designing, architecturing, and developing web applications front to
+                    back by incorporating different state-of-the-art web applications</p>
+            </div>
+            <div class="col-12 col-lg-3 col-md-6 col-sm-12">
+                <h3 class="heading mb-3 text-400">iOS Application Development</h3>
+                <p class="text-left description">Making eye-catching and smoothy apps with a professional who has a good
+                    understanding of Swift and how iOS platforms work under the hood </p>
+            </div>
+            <div class="col-12 col-lg-3 col-md-6 col-sm-12">
+                <h3 class="heading mb-3 text-400">Technology Consulting</h3>
+                <p class="text-left description">Willing to share my experience and opinions on how a web or mobile app
+                    should work and display </p>
+            </div>
+            <div class="col-12 col-lg-3 col-md-6 col-sm-12">
+                <h3 class="heading mb-3 text-400">Cloud Solutions Consulting <span class="badge badge-light">New</span>
+                </h3>
+                <p class="text-left description">Provide guidance and consultation on what public cloud provider
+                    (Microsoft Azure, AWS and Google Cloud Platform) should be chosen and the difference between them
+                </p>
+            </div>
+        </div>
+
+        <div id="contact" class="container">
+            <header class="text-center">
+                <h2 class="title heading mb-4 text-400">Contact</h2>
+            </header>
+            <form>
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email address...">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Leave your message</label>
+                    <textarea class="form-control" id="message" placeholder="What would you like to discuss?"
+                        rows="5"></textarea>
+                </div>
+                <p><a type="submit" data-target="#contact-modal" data-toggle="modal"
+                        class="btn btn-outline-light link-scroll">Contact me</a></p>
+            </form>
+
+        </div>
+    </div>
+
+    <div id="contact-modal" class="modal" tabindex="-1" role="dialog">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Sent success</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <p>Your message has been sent to Man Vu.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

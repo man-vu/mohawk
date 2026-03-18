@@ -1,0 +1,89 @@
+"""This file reads data from four different files for the banknotes task and 
+then prints scatterplots of the data.
+
+Sam Scott, Mohawk College, 2017
+"""
+
+from matplotlib import pyplot as plt
+import numpy as np
+import csv
+
+# open files
+filename_base = "parkinsons.csv"
+column_names_file = open(filename_base + "_column_names.csv", "r")
+parkinsons_dataset_file = open(filename_base + "_data.csv", "r")
+parkinsons_labels_file = open(filename_base + "_labels.csv", "r")
+
+# create CSV readers
+dataset_reader = csv.reader(parkinsons_dataset_file, delimiter=",")
+labels_reader = csv.reader(parkinsons_labels_file, delimiter=",")
+column_names_reader = csv.reader(column_names_file, delimiter=",")
+
+# read training data and labels using Python lists
+dataset_data = []
+dataset_labels = []
+column_names = []
+
+column_names = next(column_names_reader)
+for row in dataset_reader:
+    dataset_data += [[float(num) for num in row]] #this is a list comprehension
+    dataset_labels += [int(parkinsons_labels_file.readline().strip())]
+    
+
+
+
+# convert to NumPy arrays
+train_data = np.array(train_data)
+train_labels = np.array(train_labels)
+
+# separate the legal from the counterfeit
+train_data_legal = train_data[train_labels == 0]
+train_data_counter = train_data[train_labels == 1]
+
+# read testing data and labels using Python lists
+test_data = []
+test_labels = []
+for row in test_data_reader:
+    test_data += [[float(num) for num in row]]
+    test_labels += [int(test_labels_file.readline().strip())]
+
+# pull out 5 legal and 5 counterfeit cases
+test_data = test_data[5:10]+test_data[-9:-4] 
+test_labels = test_labels[5:10]+test_labels[-9:-4] 
+
+# convert to numpy arrays
+test_data = np.array(test_data)
+test_labels = np.array(test_labels)
+
+# separate the legal from the counterfeit
+test_data_legal = test_data[test_labels == 0]
+test_data_counter = test_data[test_labels == 1]
+   
+# set up the parameters of the plot
+plt.title("Banknote Authentication")
+# plt.xlabel("Variance of Wavelet Transformed Image")
+# plt.ylabel("Skewness of Wavelet Transformed Image")
+
+
+def graph(feature1, feature2):
+    plt.xlabel(column_names[feature1])
+    plt.ylabel(column_names[feature2])
+    plt.scatter(train_data_counter[:,feature1], train_data_counter[:,feature2], c="red", marker=".")
+    plt.scatter(train_data_legal[:,feature1], train_data_legal[:,feature2], c="green", marker=".")
+    plt.show()
+
+for i in range(4):
+    for j in range(4):
+        if i != j:
+            graph(i,j)
+
+# Uncomment to print unabeled test set
+#plt.scatter(test_data[:,0], test_data[:,1], marker="x", color="black")
+
+# Uncomment to print labeled test set
+#plt.scatter(test_data_counter[:,0], test_data_counter[:,1], color="red", marker="x")
+#plt.scatter(test_data_legal[:,0], test_data_legal[:,1], color="green", marker="x")
+
+# show the plot window
+
+

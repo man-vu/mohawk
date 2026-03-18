@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Exam - Man Vu 000801665</string>
+    <string name="open">Navigation Drawer opened</string>
+    <string name="close">Navigation Drawer closed</string>
+
+    <string name="name">Name</string>
+    <string name="add_grade">Add Grade</string>
+    <string name="grade">Grade</string>
+
+    <string name="data_entry">Data Entry</string>
+
+    <string name="details">Details</string>
+    <string name="email">man.vu@mohawkcollege.ca</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string-array name="queryType">
+        <item>Sort Name Desc</item>
+        <item>Sort Name Asc</item>
+        <item>Sort Grade Desc</item>
+        <item>Sort Grade Asc</item>
+    </string-array>
+</resources>

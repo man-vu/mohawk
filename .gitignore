@@ -1,0 +1,53 @@
+# Build artifacts
+bin/
+obj/
+out/
+build/
+dist/
+packages/
+*.dll
+*.pdb
+*.exe
+*.class
+*.jar
+*.apk
+*.dex
+
+# IDE / editor
+.vs/
+.idea/
+.gradle/
+*.iml
+xcuserdata/
+.VSCodeCounter/
+.nyc_output/
+nbproject/
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Secrets / env files
+.env
+.env.*
+!*.env.js
+
+# Temp files
+~$*
+
+# Archives (duplicates of extracted content)
+*.zip
+
+# Large media
+*.mp4
+*.avi
+*.mov

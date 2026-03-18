@@ -1,0 +1,15 @@
+What is the URL of this web application? 
+- https://www.wix.com/
+Who is the intended user for the application?
+- People who would like to build websites for different purposes such as portfolios, 
+- People who wish to promote their businesses, content and ideas
+
+What are the characteristics of the users of the application? e.g. beginners, experts, or both? Age? 
+- without being tech-savvy or a design guru 
+- over the age of thirteen (13) years, or sixteen (16) years if you are an individual within the European Union (EU), or of the legal age of majority
+
+How do you know these are the characteristics? (i.e. do you have a source?)
+- Terms of use: https://support.wix.com/en/article/age-requirement-for-using-wix
+
+What tasks does the application allow you to perform?
+- Offer numerous tools and features for creating, publishing and use of stunning websites, online e-commerce platforms, newsletters, galleries, media players, mobile apps and other online and mobile online and mobile applications, tools and services

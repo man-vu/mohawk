@@ -1,0 +1,52 @@
+﻿@model Northwind.ViewModels.ProductsIndexViewModel
+
+@{
+    ViewData["Title"] = "Products";
+}
+
+<h1>Products</h1>
+
+
+<form asp-action="Index" asp-controller="Products" method="get">
+    <p>
+        Category:
+        <select asp-for="categoryId" asp-items="@Model.categories"></select>
+        <input type="submit" value="Filter" class="btn btn-primary" />
+    </p>
+</form>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.products.FirstOrDefault().productName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.products.FirstOrDefault().unitPrice)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.products.FirstOrDefault().unitsInStock)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.products.FirstOrDefault().unitsOnOrder)
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.products) {
+        <tr>
+            <td>
+                <a asp-controller="Products" asp-action="Details" asp-route-id="@item.productId">@Html.DisplayFor(modelItem => item.productName)</a>
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.unitPrice)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.unitsInStock)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.unitsOnOrder)
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

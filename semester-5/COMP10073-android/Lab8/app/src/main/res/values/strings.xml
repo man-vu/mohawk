@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Lab 8 - Man Vu 000801665</string>
+    <string name="open">Navigation Drawer opened</string>
+    <string name="close">Navigation Drawer closed</string>
+
+    <string name="Mohawk_College">Mohawk College</string>
+    <string name="email">000801665@mohawkcollege.ca</string>
+
+    <string-array name="course_code_list">
+        <item>@string/COMP10200_code</item>
+        <item>@string/COMP10245_code</item>
+        <item>@string/COMP10068_code</item>
+    </string-array>
+
+    <string-array name="course_name_list">
+        <item>@string/COMP10200_name</item>
+        <item>@string/COMP10245_name</item>
+        <item>@string/COMP10068_name</item>
+    </string-array>
+
+    <string-array name="course_description_list">
+        <item>@string/COMP10200_desc</item>
+        <item>@string/COMP10245_desc</item>
+        <item>@string/COMP10068_desc</item>
+    </string-array>
+
+    <string name="COMP10200_code">COMP10200</string>
+    <string name="COMP10245_code">COMP10245</string>
+    <string name="COMP10068_code">COMP10068</string>
+
+    <string name="COMP10200_name">Machine Learning</string>
+    <string name="COMP10245_name">Analytics and Metrics</string>
+    <string name="COMP10068_name">Advanced Programming in .NET</string>
+
+    <string name="COMP10200_desc">Design computer programs that learn from data using classic machine learning algorithms and neural networks. Apply machine learning and neural network models to predictive tasks in various domains such as medical diagnosis, botany, spam filtering, sentiment analysis, computer dating, economic forecasting, and computer vision.</string>
+    <string name="COMP10245_desc">Describe, define and discuss issues in information management. Explore analytics and metrics to leverage information in the modern corporation.</string>
+    <string name="COMP10068_desc">Create and run object-oriented programming using C#. Understand and create code which includes: classes, data encapsulation, inheritance, polymorphism and operator overloading.</string>
+</resources>

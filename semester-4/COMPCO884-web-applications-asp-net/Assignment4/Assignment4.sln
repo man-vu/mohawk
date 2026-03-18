@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30717.126
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Northwind", "Northwind\Northwind.csproj", "{10452C14-DFB1-404B-85EC-84503EC1B17C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthwindAPI", "NorthwindAPI\NorthwindAPI.csproj", "{AF8C23AF-C6A0-426F-94E4-0DD16D943BFB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10452C14-DFB1-404B-85EC-84503EC1B17C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10452C14-DFB1-404B-85EC-84503EC1B17C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10452C14-DFB1-404B-85EC-84503EC1B17C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10452C14-DFB1-404B-85EC-84503EC1B17C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF8C23AF-C6A0-426F-94E4-0DD16D943BFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF8C23AF-C6A0-426F-94E4-0DD16D943BFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF8C23AF-C6A0-426F-94E4-0DD16D943BFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF8C23AF-C6A0-426F-94E4-0DD16D943BFB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6C4F7CFE-B0AC-4B02-948D-F6A4D9F62A9C}
+	EndGlobalSection
+EndGlobal

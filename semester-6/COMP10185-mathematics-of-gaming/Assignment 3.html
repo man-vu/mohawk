@@ -1,0 +1,597 @@
+<div id="assignment_show" class="assignment content_underline_links">
+    <!--Student View-->
+    <div class="assignment-title">
+      <div class="title-content">
+        <h1 class="title">
+          Assignment 3 - Dynamic Programming Optimizations
+        </h1>
+      </div>
+      <div class="assignment-buttons">
+        
+
+        
+      </div>
+    </div>
+    
+<ul class="student-assignment-overview">
+  <li>
+    <span class="title">Due</span>
+    <span class="value">
+          <span class="date_text">
+                <span class="display_date">Nov 21</span> by 
+                <span class="display_time">11:59pm</span>
+          </span>
+        </span>
+  </li>
+  <li>
+    <span class="title">Points</span>
+    <span class="value">100</span>
+  </li>
+    <li>
+      <span class="title">Submitting</span>
+      <span class="value">a file upload</span>
+    </li>
+  
+  <li>
+    <span class="title">Available</span>
+    <span class="value">
+        until Nov 23 at 11:59pm
+    </span>
+  </li>
+
+  <div class="clear"></div>
+</ul>
+
+  <div class="clear"></div>
+
+    This assignment was locked Nov 23 at 11:59pm.
+
+  <div class="clear"></div>
+
+  <div class="description user_content student-version enhanced"><p><strong>Hand in 2 java files, 1 for each question. &nbsp;Modify ONLY the KnapSackMain.java to accomplish your goals.&nbsp; All source code files must contain a header with your name and student number.&nbsp; Files not containing this header will not be graded.</strong></p>
+<p><strong>Starter files are available <a class="instructure_file_link" title="Knapsack Starter Code 20203500.zip" href="/files/7274955?wrap=1" target="_blank">here</a>.</strong></p>
+<h3><span style="text-decoration: underline;"><strong>Question 1: Knapsack 0-1 Memo Table Memory Reduction Exercise [50%]</strong></span></h3>
+<p>The 0-1 Single Goal Knapsack requires a memo table, for example a 2-dimensional array of integers that requires n*W integers, where n is the number of items to pick from and W is the maximum weight knapsack.</p>
+<p>As n*W gets large memory requirements increase. &nbsp;You will be working with a data file with 1,283 items and a weight requirement of 1,000. &nbsp;This means an approximate memory footprint of 4.89mb, a completely reasonable amount of memory overhead. The true version of this problem requires about 4.67 Tb.</p>
+<p>I have chosen this test data file for you so that you can test your solution and confirm that your new algorithm works correctly. You must modify the provided sample code so that your data structure requires no more than 2*W integers to calculate the correct maximum weight.&nbsp; Solutions that require more than 2*W integers will be graded 0.</p>
+<p>On the game the “Realms of Despair” there are thousands of items players can choose from to affect their character’s attributes. These attributes include hit points (HP), mana (MN), movement (MV), damage roll (DR), hit roll (HR), strength (STR), dexterity (DEX), constitution (CON), intelligence (INT), wisdom (WIS), and luck (LCK). You are constrained that you have only 1,000 gold pieces to spend. You must report both the value of the knapsack as well as identify all the items that produce the value.&nbsp;</p>
+<p>You must simply maximize one of these statistics as described in table 1. The sample code includes a file dataFile.csv which you are required to process. Please note that I will use a DIFFERENT data file for grading.</p>
+<p>Use the last digit of your student number to determine which statistic you should optimize</p>
+<table style="border-collapse: collapse; width: 75%; margin-left: auto; margin-right: auto; height: 367px;" border="1">
+<tbody>
+<tr style="height: 53px;">
+<td style="width: 25%; height: 53px; text-align: center;">
+<h3>Last Digit</h3>
+</td>
+<td style="width: 25%; height: 53px; text-align: center;">
+<h3>Stat to Optimize</h3>
+</td>
+<td style="width: 25%; height: 53px; text-align: center;">
+<h3>Optimal Value</h3>
+</td>
+</tr>
+<tr style="height: 53px;">
+<td style="width: 25%; height: 53px; text-align: center;">0</td>
+<td style="width: 25%; height: 53px; text-align: center;">
+<p>HP</p>
+</td>
+<td style="width: 25%; height: 53px; text-align: center;">1531</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 25%; height: 29px; text-align: center;">1</td>
+<td style="width: 25%; height: 29px; text-align: center;">MN</td>
+<td style="width: 25%; height: 29px; text-align: center;">2658</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 25%; height: 29px; text-align: center;">2</td>
+<td style="width: 25%; height: 29px; text-align: center;">MV</td>
+<td style="width: 25%; height: 29px; text-align: center;">3140</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 25%; height: 29px; text-align: center;">3</td>
+<td style="width: 25%; height: 29px; text-align: center;">DR</td>
+<td style="width: 25%; height: 29px; text-align: center;">130</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 25%; height: 29px; text-align: center;">4</td>
+<td style="width: 25%; height: 29px; text-align: center;">HR</td>
+<td style="width: 25%; height: 29px; text-align: center;">164</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 25%; height: 29px; text-align: center;">5</td>
+<td style="width: 25%; height: 29px; text-align: center;">STR</td>
+<td style="width: 25%; height: 29px; text-align: center;">123</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 25%; height: 29px; text-align: center;">6</td>
+<td style="width: 25%; height: 29px; text-align: center;">DEX</td>
+<td style="width: 25%; height: 29px; text-align: center;">120</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 25%; height: 29px; text-align: center;">7</td>
+<td style="width: 25%; height: 29px; text-align: center;">CON</td>
+<td style="width: 25%; height: 29px; text-align: center;">101</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 25%; height: 29px; text-align: center;">8</td>
+<td style="width: 25%; height: 29px; text-align: center;">INT</td>
+<td style="width: 25%; height: 29px; text-align: center;">105</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 25%; height: 29px; text-align: center;">9</td>
+<td style="width: 25%; height: 29px; text-align: center;">WIS</td>
+<td style="width: 25%; height: 29px; text-align: center;">107</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<h3>Question 2: Multi-objective Knapsack [50%]</h3>
+<p>During lecture we demonstrated that you could create a function to calculate the value to achieve a multi-objective version of the 0-1 Knapsack. Using either the starter code or your solution from question 1 add the objective to also obtain luck (LCK).</p>
+<table style="border-collapse: collapse; width: 50%; height: 319px; margin-left: auto; margin-right: auto;" border="1">
+<tbody>
+<tr style="height: 29px;">
+<td style="width: 50%; height: 29px; text-align: center;">
+<h3>Luck Value</h3>
+</td>
+<td style="width: 50%; height: 29px; text-align: center;">
+<h3>Your Stat Value</h3>
+</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 50%; height: 29px; text-align: center;">1</td>
+<td style="width: 50%; height: 29px; text-align: center;">7 HP</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 50%; height: 29px; text-align: center;">1</td>
+<td style="width: 50%; height: 29px; text-align: center;">14 MN</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 50%; height: 29px; text-align: center;">1</td>
+<td style="width: 50%; height: 29px; text-align: center;">16 MV</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 50%; height: 29px; text-align: center;">2</td>
+<td style="width: 50%; height: 29px; text-align: center;">1 DR</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 50%; height: 29px; text-align: center;">4</td>
+<td style="width: 50%; height: 29px; text-align: center;">3 HR</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 50%; height: 29px; text-align: center;">1</td>
+<td style="width: 50%; height: 29px; text-align: center;">2 STR</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 50%; height: 29px; text-align: center;">1</td>
+<td style="width: 50%; height: 29px; text-align: center;">2 DEX</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 50%; height: 29px; text-align: center;">1</td>
+<td style="width: 50%; height: 29px; text-align: center;">1 CON</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 50%; height: 29px; text-align: center;">1</td>
+<td style="width: 50%; height: 29px; text-align: center;">3 INT</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 50%; height: 29px; text-align: center;">1</td>
+<td style="width: 50%; height: 29px; text-align: center;">3 WIS</td>
+</tr>
+</tbody>
+</table>
+<p>Print the new possible maximum value and collection of items that make up this set.</p>
+<p><span style="text-decoration: underline;"><strong>NOTE: Your value must remain an integer of lossless precision, therefore arrange your formula appropriately.</strong></span></p>
+<div style="display: none;" data-item-id="null">
+<p>Assignment 3 – Dynamic Programming</p>
+<p>Hand in 2 java files, 1 for each question. &nbsp;Modify ONLY the KnapSackMain.java to accomplish your goals.<br>Question 1: Knapsack 0-1 Memo Table Memory Reduction Exercise [50%]<br>The 0-1 Single Goal Knapsack requires a memo table, for example a 2-dimensional array of integers that requires n*W integers, where n is the number of items to pick from and W is the maximum weight knapsack.</p>
+<p>As n*W gets large memory requirements increase. &nbsp;You will be working with a data file with 1,283 items and a weight requirement of 1,000. &nbsp;This means an approximate memory footprint of 4.89mb, a completely reasonable amount of memory overhead. The true version of this problem requires about 4.67 Tb.</p>
+<p>I have chosen this test data file for you so that you can test your solution and confirm that your new algorithm works correctly. You must modify the provided sample code so that your data structure requires no more than 2*W integers to calculate the correct maximum weight.</p>
+<p>On the game the “Realms of Despair” there are thousands of items players can choose from to affect their character’s attributes. These attributes include hit points (HP), mana (MN), movement (MV), damage roll (DR), hit roll (HR), strength (STR), dexterity (DEX), constitution (CON), intelligence (INT), wisdom (WIS), and luck (LCK). You are constrained that you have only 1,000 gold pieces to spend. You must report both the value of the knapsack as well as identify all the items that produce the value.&nbsp;</p>
+<p>You must simply maximize one of these statistics as described in table 1. The sample code includes a file dataFile.csv which you are required to process. Please note that I will use a DIFFERENT data file for grading.</p>
+<p>Use the last digit of your student number to determine which statistic you should optimize Optimize &nbsp;Gold Constraint &nbsp;Optimal Value&nbsp;<br>0 &nbsp;HP &nbsp;1,000 &nbsp;1531&nbsp;<br>1 &nbsp;MN &nbsp;1,000 &nbsp;2658&nbsp;<br>2 &nbsp;MV &nbsp;1,000 &nbsp;3140&nbsp;<br>3 &nbsp;DR &nbsp;1,000 &nbsp;130&nbsp;<br>4 &nbsp;HR &nbsp;1,000 &nbsp;164&nbsp;<br>5 &nbsp;STR &nbsp;1,000 &nbsp;123&nbsp;<br>6 &nbsp;DEX 1,000 &nbsp;120<br>7 &nbsp;CON 1,000 &nbsp;101<br>8 &nbsp;INT &nbsp;1,000 &nbsp;105<br>9 &nbsp;WIS &nbsp;1,000 &nbsp;107</p>
+<p>Question 2: Multi-objective Knapsack [50%]<br>During lecture we demonstrated that you could create a function to calculate the value to achieve a multi-objective version of the 0-1 Knapsack. Using either the starter code or your solution from question 1 add the objective to also obtain luck (LCK). &nbsp;Luck is valued the same as 7 HP, 14 MN, 16 MV, ½ DR, 2/3 HR, and twice as valuable as STR, DEX, CON, INT, WIS.<br>Print the new possible maximum value and collection of items that make up this set.</p>
+<h1>Assignment 3 – Dynamic Programming</h1>
+<p>&nbsp;</p>
+<p>Hand in 2 java files, 1 for each question.&nbsp; Modify ONLY the KnapSackMain.java to accomplish your goals.</p>
+<h2>Question 1: Knapsack 0-1 Memo Table Memory Reduction Exercise [50%]</h2>
+<p>The 0-1 Single Goal Knapsack requires a memo table, for example a 2-dimensional array of integers that requires n*W integers, where n is the number of items to pick from and W is the maximum weight knapsack.</p>
+<p>&nbsp;</p>
+<p>As n*W gets large memory requirements increase.&nbsp; You will be working with a data file with 1,283 items and a weight requirement of 1,000.&nbsp; This means an approximate memory footprint of 4.89mb, a completely reasonable amount of memory overhead. The true version of this problem requires about 4.67 Tb.</p>
+<p>&nbsp;</p>
+<p>I have chosen this test data file for you so that you can test your solution and confirm that your new algorithm works correctly. You must modify the provided sample code so that your data structure requires no more than 2*W integers to calculate the correct maximum weight.</p>
+<p>&nbsp;</p>
+<p>On the game the “Realms of Despair” there are thousands of items players can choose from to affect their character’s attributes. These attributes include hit points (HP), mana (MN), movement (MV), damage roll (DR), hit roll (HR), strength (STR), dexterity (DEX), constitution (CON), intelligence (INT), wisdom (WIS), and luck (LCK). You are constrained that you have only 1,000 gold pieces to spend. You must report both the value of the knapsack as well as identify all the items that produce the value.</p>
+<p>&nbsp;</p>
+<p>You must simply maximize one of these statistics as described in table 1. The sample code includes a file dataFile.csv which you are required to process. Please note that I will use a DIFFERENT data file for grading.</p>
+<p>&nbsp;</p>
+<table width="642">
+<tbody>
+<tr>
+<td width="154">
+<p>Use the last digit of your student number to determine which statistic you should optimize</p>
+</td>
+<td width="154">
+<p>Optimize</p>
+</td>
+<td width="154">
+<p>Gold Constraint</p>
+</td>
+<td width="180">
+<p>Optimal Value</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>0</p>
+</td>
+<td width="154">
+<p>HP</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>1531</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>1</p>
+</td>
+<td width="154">
+<p>MN</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>2658</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>2</p>
+</td>
+<td width="154">
+<p>MV</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>3140</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>3</p>
+</td>
+<td width="154">
+<p>DR</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>130</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>4</p>
+</td>
+<td width="154">
+<p>HR</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>164</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>5</p>
+</td>
+<td width="154">
+<p>STR</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>123</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>6</p>
+</td>
+<td width="154">
+<p>DEX</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>120</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>7</p>
+</td>
+<td width="154">
+<p>CON</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>101</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>8</p>
+</td>
+<td width="154">
+<p>INT</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>105</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>9</p>
+</td>
+<td width="154">
+<p>WIS</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>107</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<h2>Question 2: Multi-objective Knapsack [50%]</h2>
+<p>During lecture we demonstrated that you could create a function to calculate the value to achieve a multi-objective version of the 0-1 Knapsack. Using either the starter code or your solution from question 1 add the objective to also obtain luck (LCK).&nbsp; Luck is valued the same as 7 HP, 14 MN, 16 MV, ½ DR, 2/3 HR, and twice as valuable as STR, DEX, CON, INT, WIS.</p>
+<p>Print the new possible maximum value and collection of items that make up this set.</p>
+<h1>Assignment 3 – Dynamic Programming</h1>
+<p>&nbsp;</p>
+<p>Hand in 2 java files, 1 for each question.&nbsp; Modify ONLY the KnapSackMain.java to accomplish your goals.</p>
+<h2>Question 1: Knapsack 0-1 Memo Table Memory Reduction Exercise [50%]</h2>
+<p>The 0-1 Single Goal Knapsack requires a memo table, for example a 2-dimensional array of integers that requires n*W integers, where n is the number of items to pick from and W is the maximum weight knapsack.</p>
+<p>&nbsp;</p>
+<p>As n*W gets large memory requirements increase.&nbsp; You will be working with a data file with 1,283 items and a weight requirement of 1,000.&nbsp; This means an approximate memory footprint of 4.89mb, a completely reasonable amount of memory overhead. The true version of this problem requires about 4.67 Tb.</p>
+<p>&nbsp;</p>
+<p>I have chosen this test data file for you so that you can test your solution and confirm that your new algorithm works correctly. You must modify the provided sample code so that your data structure requires no more than 2*W integers to calculate the correct maximum weight.</p>
+<p>&nbsp;</p>
+<p>On the game the “Realms of Despair” there are thousands of items players can choose from to affect their character’s attributes. These attributes include hit points (HP), mana (MN), movement (MV), damage roll (DR), hit roll (HR), strength (STR), dexterity (DEX), constitution (CON), intelligence (INT), wisdom (WIS), and luck (LCK). You are constrained that you have only 1,000 gold pieces to spend. You must report both the value of the knapsack as well as identify all the items that produce the value.</p>
+<p>&nbsp;</p>
+<p>You must simply maximize one of these statistics as described in table 1. The sample code includes a file dataFile.csv which you are required to process. Please note that I will use a DIFFERENT data file for grading.</p>
+<p>&nbsp;</p>
+<table width="642">
+<tbody>
+<tr>
+<td width="154">
+<p>Use the last digit of your student number to determine which statistic you should optimize</p>
+</td>
+<td width="154">
+<p>Optimize</p>
+</td>
+<td width="154">
+<p>Gold Constraint</p>
+</td>
+<td width="180">
+<p>Optimal Value</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>0</p>
+</td>
+<td width="154">
+<p>HP</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>1531</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>1</p>
+</td>
+<td width="154">
+<p>MN</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>2658</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>2</p>
+</td>
+<td width="154">
+<p>MV</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>3140</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>3</p>
+</td>
+<td width="154">
+<p>DR</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>130</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>4</p>
+</td>
+<td width="154">
+<p>HR</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>164</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>5</p>
+</td>
+<td width="154">
+<p>STR</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>123</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>6</p>
+</td>
+<td width="154">
+<p>DEX</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>120</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>7</p>
+</td>
+<td width="154">
+<p>CON</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>101</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>8</p>
+</td>
+<td width="154">
+<p>INT</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>105</p>
+</td>
+</tr>
+<tr>
+<td width="154">
+<p>9</p>
+</td>
+<td width="154">
+<p>WIS</p>
+</td>
+<td width="154">
+<p>1,000</p>
+</td>
+<td width="180">
+<p>107</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<h2>Question 2: Multi-objective Knapsack [50%]</h2>
+<p>During lecture we demonstrated that you could create a function to calculate the value to achieve a multi-objective version of the 0-1 Knapsack. Using either the starter code or your solution from question 1 add the objective to also obtain luck (LCK).&nbsp; Luck is valued the same as 7 HP, 14 MN, 16 MV, ½ DR, 2/3 HR, and twice as valuable as STR, DEX, CON, INT, WIS.</p>
+<p>Print the new possible maximum value and collection of items that make up this set.</p>
+<p>Assignment 3 – Dynamic Programming</p>
+<p>Hand in 2 java files, 1 for each question. &nbsp;Modify ONLY the KnapSackMain.java to accomplish your goals.<br>Question 1: Knapsack 0-1 Memo Table Memory Reduction Exercise [50%]<br>The 0-1 Single Goal Knapsack requires a memo table, for example a 2-dimensional array of integers that requires n*W integers, where n is the number of items to pick from and W is the maximum weight knapsack.</p>
+<p>As n*W gets large memory requirements increase. &nbsp;You will be working with a data file with 1,283 items and a weight requirement of 1,000. &nbsp;This means an approximate memory footprint of 4.89mb, a completely reasonable amount of memory overhead. The true version of this problem requires about 4.67 Tb.</p>
+<p>I have chosen this test data file for you so that you can test your solution and confirm that your new algorithm works correctly. You must modify the provided sample code so that your data structure requires no more than 2*W integers to calculate the correct maximum weight.</p>
+<p>On the game the “Realms of Despair” there are thousands of items players can choose from to affect their character’s attributes. These attributes include hit points (HP), mana (MN), movement (MV), damage roll (DR), hit roll (HR), strength (STR), dexterity (DEX), constitution (CON), intelligence (INT), wisdom (WIS), and luck (LCK). You are constrained that you have only 1,000 gold pieces to spend. You must report both the value of the knapsack as well as identify all the items that produce the value.&nbsp;</p>
+<p>You must simply maximize one of these statistics as described in table 1. The sample code includes a file dataFile.csv which you are required to process. Please note that I will use a DIFFERENT data file for grading.</p>
+<p>Use the last digit of your student number to determine which statistic you should optimize Optimize &nbsp;Gold Constraint &nbsp;Optimal Value&nbsp;<br>0 &nbsp;HP &nbsp;1,000 &nbsp;1531&nbsp;<br>1 &nbsp;MN &nbsp;1,000 &nbsp;2658&nbsp;<br>2 &nbsp;MV &nbsp;1,000 &nbsp;3140&nbsp;<br>3 &nbsp;DR &nbsp;1,000 &nbsp;130&nbsp;<br>4 &nbsp;HR &nbsp;1,000 &nbsp;164&nbsp;<br>5 &nbsp;STR &nbsp;1,000 &nbsp;123&nbsp;<br>6 &nbsp;DEX 1,000 &nbsp;120<br>7 &nbsp;CON 1,000 &nbsp;101<br>8 &nbsp;INT &nbsp;1,000 &nbsp;105<br>9 &nbsp;WIS &nbsp;1,000 &nbsp;107</p>
+<p>Question 2: Multi-objective Knapsack [50%]<br>During lecture we demonstrated that you could create a function to calculate the value to achieve a multi-objective version of the 0-1 Knapsack. Using either the starter code or your solution from question 1 add the objective to also obtain luck (LCK). &nbsp;Luck is valued the same as 7 HP, 14 MN, 16 MV, ½ DR, 2/3 HR, and twice as valuable as STR, DEX, CON, INT, WIS.<br>Print the new possible maximum value and collection of items that make up this set.</p>
+<p>Hand in 2 java files, 1 for each question.&nbsp; Modify ONLY the KnapSackMain.java to accomplish your goals.</p>
+<p>Hand in 2 java files, 1 for each question.&nbsp; Modify ONLY the KnapSackMain.java to accomplish your goals.</p>
+<p>Hand in 2 java files, 1 for each question.&nbsp; Modify ONLY the KnapSackMain.java to accomplish your goals.</p>
+<p>Hand in 2 java files, 1 for each question.&nbsp; Modify ONLY the KnapSackMain.java to accomplish your goals.</p>
+<p>Assignment 3 – Dynamic Programming</p>
+<p>Hand in 2 java files, 1 for each question. &nbsp;Modify ONLY the KnapSackMain.java to accomplish your goals.<br>Question 1: Knapsack 0-1 Memo Table Memory Reduction Exercise [50%]<br>The 0-1 Single Goal Knapsack requires a memo table, for example a 2-dimensional array of integers that requires n*W integers, where n is the number of items to pick from and W is the maximum weight knapsack.</p>
+<p>As n*W gets large memory requirements increase. &nbsp;You will be working with a data file with 1,283 items and a weight requirement of 1,000. &nbsp;This means an approximate memory footprint of 4.89mb, a completely reasonable amount of memory overhead. The true version of this problem requires about 4.67 Tb.</p>
+<p>I have chosen this test data file for you so that you can test your solution and confirm that your new algorithm works correctly. You must modify the provided sample code so that your data structure requires no more than 2*W integers to calculate the correct maximum weight.</p>
+<p>On the game the “Realms of Despair” there are thousands of items players can choose from to affect their character’s attributes. These attributes include hit points (HP), mana (MN), movement (MV), damage roll (DR), hit roll (HR), strength (STR), dexterity (DEX), constitution (CON), intelligence (INT), wisdom (WIS), and luck (LCK). You are constrained that you have only 1,000 gold pieces to spend. You must report both the value of the knapsack as well as identify all the items that produce the value.&nbsp;</p>
+<p>You must simply maximize one of these statistics as described in table 1. The sample code includes a file dataFile.csv which you are required to process. Please note that I will use a DIFFERENT data file for grading.</p>
+<p>Use the last digit of your student number to determine which statistic you should optimize Optimize &nbsp;Gold Constraint &nbsp;Optimal Value&nbsp;<br>0 &nbsp;HP &nbsp;1,000 &nbsp;1531&nbsp;<br>1 &nbsp;MN &nbsp;1,000 &nbsp;2658&nbsp;<br>2 &nbsp;MV &nbsp;1,000 &nbsp;3140&nbsp;<br>3 &nbsp;DR &nbsp;1,000 &nbsp;130&nbsp;<br>4 &nbsp;HR &nbsp;1,000 &nbsp;164&nbsp;<br>5 &nbsp;STR &nbsp;1,000 &nbsp;123&nbsp;<br>6 &nbsp;DEX 1,000 &nbsp;120<br>7 &nbsp;CON 1,000 &nbsp;101<br>8 &nbsp;INT &nbsp;1,000 &nbsp;105<br>9 &nbsp;WIS &nbsp;1,000 &nbsp;107</p>
+<p>Question 2: Multi-objective Knapsack [50%]<br>During lecture we demonstrated that you could create a function to calculate the value to achieve a multi-objective version of the 0-1 Knapsack. Using either the starter code or your solution from question 1 add the objective to also obtain luck (LCK). &nbsp;Luck is valued the same as 7 HP, 14 MN, 16 MV, ½ DR, 2/3 HR, and twice as valuable as STR, DEX, CON, INT, WIS.<br>Print the new possible maximum value and collection of items that make up this set.</p>
+<p>Assignment 3 – Dynamic Programming</p>
+<p>Hand in 2 java files, 1 for each question. &nbsp;Modify ONLY the KnapSackMain.java to accomplish your goals.<br>Question 1: Knapsack 0-1 Memo Table Memory Reduction Exercise [50%]<br>The 0-1 Single Goal Knapsack requires a memo table, for example a 2-dimensional array of integers that requires n*W integers, where n is the number of items to pick from and W is the maximum weight knapsack.</p>
+<p>As n*W gets large memory requirements increase. &nbsp;You will be working with a data file with 1,283 items and a weight requirement of 1,000. &nbsp;This means an approximate memory footprint of 4.89mb, a completely reasonable amount of memory overhead. The true version of this problem requires about 4.67 Tb.</p>
+<p>I have chosen this test data file for you so that you can test your solution and confirm that your new algorithm works correctly. You must modify the provided sample code so that your data structure requires no more than 2*W integers to calculate the correct maximum weight.</p>
+<p>On the game the “Realms of Despair” there are thousands of items players can choose from to affect their character’s attributes. These attributes include hit points (HP), mana (MN), movement (MV), damage roll (DR), hit roll (HR), strength (STR), dexterity (DEX), constitution (CON), intelligence (INT), wisdom (WIS), and luck (LCK). You are constrained that you have only 1,000 gold pieces to spend. You must report both the value of the knapsack as well as identify all the items that produce the value.&nbsp;</p>
+<p>You must simply maximize one of these statistics as described in table 1. The sample code includes a file dataFile.csv which you are required to process. Please note that I will use a DIFFERENT data file for grading.</p>
+<p>Use the last digit of your student number to determine which statistic you should optimize Optimize &nbsp;Gold Constraint &nbsp;Optimal Value&nbsp;<br>0 &nbsp;HP &nbsp;1,000 &nbsp;1531&nbsp;<br>1 &nbsp;MN &nbsp;1,000 &nbsp;2658&nbsp;<br>2 &nbsp;MV &nbsp;1,000 &nbsp;3140&nbsp;<br>3 &nbsp;DR &nbsp;1,000 &nbsp;130&nbsp;<br>4 &nbsp;HR &nbsp;1,000 &nbsp;164&nbsp;<br>5 &nbsp;STR &nbsp;1,000 &nbsp;123&nbsp;<br>6 &nbsp;DEX 1,000 &nbsp;120<br>7 &nbsp;CON 1,000 &nbsp;101<br>8 &nbsp;INT &nbsp;1,000 &nbsp;105<br>9 &nbsp;WIS &nbsp;1,000 &nbsp;107</p>
+<p>Question 2: Multi-objective Knapsack [50%]<br>During lecture we demonstrated that you could create a function to calculate the value to achieve a multi-objective version of the 0-1 Knapsack. Using either the starter code or your solution from question 1 add the objective to also obtain luck (LCK). &nbsp;Luck is valued the same as 7 HP, 14 MN, 16 MV, ½ DR, 2/3 HR, and twice as valuable as STR, DEX, CON, INT, WIS.<br>Print the new possible maximum value and collection of items that make up this set.</p>
+<p>Assignment 3 – Dynamic Programming</p>
+<p>Hand in 2 java files, 1 for each question. &nbsp;Modify ONLY the KnapSackMain.java to accomplish your goals.<br>Question 1: Knapsack 0-1 Memo Table Memory Reduction Exercise [50%]<br>The 0-1 Single Goal Knapsack requires a memo table, for example a 2-dimensional array of integers that requires n*W integers, where n is the number of items to pick from and W is the maximum weight knapsack.</p>
+<p>As n*W gets large memory requirements increase. &nbsp;You will be working with a data file with 1,283 items and a weight requirement of 1,000. &nbsp;This means an approximate memory footprint of 4.89mb, a completely reasonable amount of memory overhead. The true version of this problem requires about 4.67 Tb.</p>
+<p>I have chosen this test data file for you so that you can test your solution and confirm that your new algorithm works correctly. You must modify the provided sample code so that your data structure requires no more than 2*W integers to calculate the correct maximum weight.</p>
+<p>On the game the “Realms of Despair” there are thousands of items players can choose from to affect their character’s attributes. These attributes include hit points (HP), mana (MN), movement (MV), damage roll (DR), hit roll (HR), strength (STR), dexterity (DEX), constitution (CON), intelligence (INT), wisdom (WIS), and luck (LCK). You are constrained that you have only 1,000 gold pieces to spend. You must report both the value of the knapsack as well as identify all the items that produce the value.&nbsp;</p>
+<p>You must simply maximize one of these statistics as described in table 1. The sample code includes a file dataFile.csv which you are required to process. Please note that I will use a DIFFERENT data file for grading.</p>
+<p>Use the last digit of your student number to determine which statistic you should optimize Optimize &nbsp;Gold Constraint &nbsp;Optimal Value&nbsp;<br>0 &nbsp;HP &nbsp;1,000 &nbsp;1531&nbsp;<br>1 &nbsp;MN &nbsp;1,000 &nbsp;2658&nbsp;<br>2 &nbsp;MV &nbsp;1,000 &nbsp;3140&nbsp;<br>3 &nbsp;DR &nbsp;1,000 &nbsp;130&nbsp;<br>4 &nbsp;HR &nbsp;1,000 &nbsp;164&nbsp;<br>5 &nbsp;STR &nbsp;1,000 &nbsp;123&nbsp;<br>6 &nbsp;DEX 1,000 &nbsp;120<br>7 &nbsp;CON 1,000 &nbsp;101<br>8 &nbsp;INT &nbsp;1,000 &nbsp;105<br>9 &nbsp;WIS &nbsp;1,000 &nbsp;107</p>
+<p>Question 2: Multi-objective Knapsack [50%]<br>During lecture we demonstrated that you could create a function to calculate the value to achieve a multi-objective version of the 0-1 Knapsack. Using either the starter code or your solution from question 1 add the objective to also obtain luck (LCK). &nbsp;Luck is valued the same as 7 HP, 14 MN, 16 MV, ½ DR, 2/3 HR, and twice as valuable as STR, DEX, CON, INT, WIS.<br>Print the new possible maximum value and collection of items that make up this set.</p>
+<p>Assignment 3 – Dynamic Programming</p>
+<p>Hand in 2 java files, 1 for each question. &nbsp;Modify ONLY the KnapSackMain.java to accomplish your goals.<br>Question 1: Knapsack 0-1 Memo Table Memory Reduction Exercise [50%]<br>The 0-1 Single Goal Knapsack requires a memo table, for example a 2-dimensional array of integers that requires n*W integers, where n is the number of items to pick from and W is the maximum weight knapsack.</p>
+<p>As n*W gets large memory requirements increase. &nbsp;You will be working with a data file with 1,283 items and a weight requirement of 1,000. &nbsp;This means an approximate memory footprint of 4.89mb, a completely reasonable amount of memory overhead. The true version of this problem requires about 4.67 Tb.</p>
+<p>I have chosen this test data file for you so that you can test your solution and confirm that your new algorithm works correctly. You must modify the provided sample code so that your data structure requires no more than 2*W integers to calculate the correct maximum weight.</p>
+<p>On the game the “Realms of Despair” there are thousands of items players can choose from to affect their character’s attributes. These attributes include hit points (HP), mana (MN), movement (MV), damage roll (DR), hit roll (HR), strength (STR), dexterity (DEX), constitution (CON), intelligence (INT), wisdom (WIS), and luck (LCK). You are constrained that you have only 1,000 gold pieces to spend. You must report both the value of the knapsack as well as identify all the items that produce the value.&nbsp;</p>
+<p>You must simply maximize one of these statistics as described in table 1. The sample code includes a file dataFile.csv which you are required to process. Please note that I will use a DIFFERENT data file for grading.</p>
+<p>Use the last digit of your student number to determine which statistic you should optimize Optimize &nbsp;Gold Constraint &nbsp;Optimal Value&nbsp;<br>0 &nbsp;HP &nbsp;1,000 &nbsp;1531&nbsp;<br>1 &nbsp;MN &nbsp;1,000 &nbsp;2658&nbsp;<br>2 &nbsp;MV &nbsp;1,000 &nbsp;3140&nbsp;<br>3 &nbsp;DR &nbsp;1,000 &nbsp;130&nbsp;<br>4 &nbsp;HR &nbsp;1,000 &nbsp;164&nbsp;<br>5 &nbsp;STR &nbsp;1,000 &nbsp;123&nbsp;<br>6 &nbsp;DEX 1,000 &nbsp;120<br>7 &nbsp;CON 1,000 &nbsp;101<br>8 &nbsp;INT &nbsp;1,000 &nbsp;105<br>9 &nbsp;WIS &nbsp;1,000 &nbsp;107</p>
+<p>Question 2: Multi-objective Knapsack [50%]<br>During lecture we demonstrated that you could create a function to calculate the value to achieve a multi-objective version of the 0-1 Knapsack. Using either the starter code or your solution from question 1 add the objective to also obtain luck (LCK). &nbsp;Luck is valued the same as 7 HP, 14 MN, 16 MV, ½ DR, 2/3 HR, and twice as valuable as STR, DEX, CON, INT, WIS.<br>Print the new possible maximum value and collection of items that make up this set.</p>
+&nbsp;</div></div>
+
+
+  <div style="display: none;">
+    <span class="timestamp">1606021199</span>
+    <span class="due_date_string">11/21/2020</span>
+    <span class="due_time_string">11:59pm</span>
+  </div>
+</div>

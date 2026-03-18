@@ -1,0 +1,30 @@
+#header, #video {
+    border: 5px solid black;
+}
+
+#header img {
+    object-fit: fill;
+}
+
+#study, #learn, #work, #disclaimer {
+    border: 5px solid;
+    padding-left: 20px;
+}
+
+#study {
+    border-color: #780032;
+}
+#learn {
+    border-color: #B20437;
+}
+#work {
+    border-color: #F48221;
+}
+
+/* Responsive settings */
+
+@media only screen and (max-width: 575.98px) { 
+    #disclaimer {
+        display: none;
+    }
+}

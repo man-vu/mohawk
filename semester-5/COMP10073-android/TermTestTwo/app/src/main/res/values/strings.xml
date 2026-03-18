@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Term Test Two - Man Vu 000801665</string>
+    <string name="acc">accept sender prefix</string>
+    <string name="title">Text Message Filter</string>
+    <string name="from">from: (%1$s) %2$s-%3$s</string>
+    <string name="from2">from: %1$s</string>
+    <string name="mesg">mesg: %1$s</string>
+</resources>

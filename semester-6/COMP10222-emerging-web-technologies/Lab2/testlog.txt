@@ -1,0 +1,83 @@
+SlackbotAPP  10:59 PM
+Restaurant 1 - Cowabunga - 536 Upper Wellington Street Hamilton, ON L9A 3P5 Canada
+Restaurant 2 - Namu - 186 King Street W Dundas, ON L9H 1V4 Canada
+Restaurant 3 - The Ship - 23 Augusta Street Hamilton, ON L8N 1P6 Canada
+Restaurant 4 - Calabar kitchen Canada - 2 King Street W Unit 10 Hamilton, ON L8P 1A1 Canada
+Restaurant 5 - Mezcal Tacos & Tequila - 150 James Street S Hamilton, ON L8P 3A2 Canada
+white_check_mark
+eyes
+raised_hands
+React
+Reply
+
+
+manctgamer  10:59 PM
+Events 79.8861W 43.2383N
+
+SlackbotAPP  10:59 PM
+Event 1 - Ailey II - The talented dancers of Ailey II are renowned for captivating audiences and translating their strength and agility into powerful performances. Under the... - 440 Locust Street Burlington, ON L7S 1T7 Canada
+Event 2 - Canadas Largest Ribfest - This year marks the 20th anniversary of Canada's Largest Ribfest, located at Burlington's Spencer Smith Park features 19 award-winning Ribbers from all over... - 1400 Lakeshore Road Burlington, ON L7S 2J1 Canada
+Event 3 - Burlington Comedy Festival - First Ever Burlington Comedy Festival Lineup Brings the Funny
+Celebrating its inaugural year, the Burlington Credit Comedy Festival will bring acclaimed... - 531 Brant Street Burlington, ON L7R 2G6 Canada
+Event 4 - Burlington Food Truck Festival - New for the 2017 season, The Canadian Food Truck Festivals is expanding to Burlington! Serving up some of the best food from the country, this is a festival... - 1400 Lakeshore Road Burlington, ON L7S 2J1 Canada
+Event 5 - Burlington's Lakeside Festival of Lights - Come check out the magical lights and displays and capture the holiday spirit with friends and family at Spencer Smith Park. The lights are on daily from... - 1400 Lakeshore Road Burlington, ON L7S 2J1 Canada
+
+manctgamer  10:59 PM
+Top 10 135 Fennell Avenue West, Hamilton, Ontario
+
+SlackbotAPP  10:59 PM
+Restaurant 1 - Cannon Coffee - 179 Ottawa Street N Hamilton, ON L8H 3Z4 Canada
+Restaurant 2 - Quatrefoil Restaurant - 16 Sydenham Street Hamilton, ON L9H 2T5 Canada
+Restaurant 3 - Earth To Table : Bread Bar - 258 Locke Street S Hamilton, ON L8P 4B9 Canada
+Restaurant 4 - Hambrgr - 49 King William Street Hamilton, ON L8R 1A2 Canada
+Restaurant 5 - The Ship - 23 Augusta Street Hamilton, ON L8N 1P6 Canada
+Restaurant 6 - Charred Chicken - 244 James Street N Hamilton, ON L8R 2L2 Canada
+Restaurant 7 - The French - 37 King William Street Hamilton, ON L8R 1A1 Canada
+Restaurant 8 - Saint James Espresso Bar & Eatery - 170 James Street N Hamilton, ON L8R 2L1 Canada
+Restaurant 9 - The Burnt Tongue - 10 Cannon St E Hamilton, ON L8L 1Z5 Canada
+Restaurant 10 - Mezcal Tacos & Tequila - 150 James Street S Hamilton, ON L8P 3A2 Canada
+
+manctgamer  10:59 PM
+Closest 7 135 Fennell Avenue West, Hamilton, Ontario
+
+SlackbotAPP  10:59 PM
+Restaurant 1 - The Cellar - Mohawk College Lower Level G-wing Hamilton, ON L9C 1E9 Canada
+Restaurant 2 - Shisha Kaif - 592 Upper James Street Unit 1 Hamilton, ON L9C 2Z1 Canada
+Restaurant 3 - Pita Pit - 649 Upper James Street Hamilton, ON L9C 2Y9 Canada
+Restaurant 4 - Marino Pizza - 601 Upper James Street Hamilton, ON L9C 2Y7 Canada
+Restaurant 5 - Bring Your Dog Cafe & Pub - 9 Richwill Road Hamilton, ON L9C 1R8 Canada
+Restaurant 6 - Firth's Celtic Pub - 543 Upper James Street Hamilton, ON L9C 2Y5 Canada
+Restaurant 7 - Pho Binh Minh Vietnamese Cuisine - 740 Upper James Street Hamilton, ON L9C 3A2 Canada
+
+manctgamer  10:59 PM
+FindMe sushi 135 Fennell Avenue West, Hamilton, Ontario
+New
+
+SlackbotAPP  10:59 PM
+Restaurant 1 - August 8 - Rating: 3.5 - 1066 Upper James Street Hamilton, ON L9C 3A9 Canada
+Restaurant 2 - Paper Crane Sushi - Rating: 4.5 - 163 John Street South Hamilton, ON L8N 2C3 Canada
+Restaurant 3 - Tatemono Sushi Bar & Restaurant - Rating: 3.5 - 135 King Street E Hamilton, ON L8N 1B2 Canada
+Restaurant 4 - Charlie’s Chopsticks - Rating: 5 - 1035 King Street W Hamilton, ON L8S 1L6 Canada
+Restaurant 5 - Sushi On Fennell - Rating: 4 - 669 Fennell Avenue E Hamilton, ON L8V 1V3 Canada
+
+manctgamer  10:59 PM
+Reviews Spring Sushi 135 Fennell Avenue West, Hamilton, Ontario
+
+SlackbotAPP  10:59 PM
+Review 1 - Nicholas C. - 1 - I often eat here, because it's better than the other alternatives on campus. Normally decent enough service, except for today.
+Five girls, two guys, and...
+https://www.yelp.com/biz/the-cellar-hamilton?adjust_creative=4DVyzjlrbEa5J0NeWBpjxA&hrid=OYmNDvkVHBkBx6lZdzLdhg&utm_campaign=yelp_api_v3&utm_medium=api_v3_business_reviews&utm_source=4DVyzjlrbEa5J0NeWBpjxA
+Review 2 - Aaron B. - 2 - Besides the fact it's the campus bar, it's not a place that really values their customers and wouldn't survive as a real bar.
+I bought a Canadian but...
+https://www.yelp.com/biz/the-cellar-hamilton?adjust_creative=4DVyzjlrbEa5J0NeWBpjxA&hrid=2C2kCteij9gEkafX8gXM3g&utm_campaign=yelp_api_v3&utm_medium=api_v3_business_reviews&utm_source=4DVyzjlrbEa5J0NeWBpjxA
+Review 3 - Reginal F. - 5 - Wowser what a place! The chiki fingys have the best crumblys. Always nice people here that care about you as a human being. Shout out Ali G.
+https://www.yelp.com/biz/the-cellar-hamilton?adjust_creative=4DVyzjlrbEa5J0NeWBpjxA&hrid=dstMSELZDEcfeAHOUpbBOw&utm_campaign=yelp_api_v3&utm_medium=api_v3_business_reviews&utm_source=4DVyzjlrbEa5J0NeWBpjxA
+
+manctgamer  10:59 PM
+SearchByPhone 16479734020
+
+SlackbotAPP  10:59 PM
+Restaurant 1 - Shisha Kaif - 592 Upper James Street Unit 1 Hamilton, ON L9C 2Z1 Canada
+
+manctgamer  11:00 PM
+StatusUpdate warning Test message!!!

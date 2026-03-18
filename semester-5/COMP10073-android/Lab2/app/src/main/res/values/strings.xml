@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Lab 2 - Man Vu 000801665</string>
+    <string name="from_activity_one">From Activity One</string>
+    <string name="from_activity_two">From Activity Two</string>
+    <string name="from_activity_three">From Activity Three</string>
+    <string name="activity_one">Activity One</string>
+    <string name="activity_two">Activity Two</string>
+    <string name="activity_three">Activity Three</string>
+    <string name="this_is_activity_one">This is Activity One</string>
+    <string name="this_is_activity_two">This is Activity Two</string>
+    <string name="this_is_activity_three">This is Activity Three</string>
+    <string-array name="activity_array">
+        <item>Activity One</item>
+        <item>Activity Two</item>
+        <item>Activity Three</item>
+    </string-array>
+</resources>

@@ -1,0 +1,9 @@
+        charBoard[0][0] = 'X';
+        charBoard[0][1] = 'O';
+        charBoard[0][2] = 'O';
+        charBoard[1][0] = board.get(3) == "" ? charBoard[1][0] : String.valueOf(board.get(3)).charAt(0);
+        charBoard[1][1] = 'O';
+        charBoard[1][2] = board.get(5) == "" ? charBoard[1][2] : String.valueOf(board.get(5)).charAt(0);
+        charBoard[2][0] = board.get(0) == "" ? charBoard[2][0] : String.valueOf(board.get(0)).charAt(0);
+        charBoard[2][1] = 'X';
+        charBoard[2][2] = 'X';

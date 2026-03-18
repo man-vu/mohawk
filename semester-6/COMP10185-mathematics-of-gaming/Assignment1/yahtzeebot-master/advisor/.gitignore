@@ -1,0 +1,14 @@
+# npm packages
+node_modules/
+
+# WebStorm
+.idea/
+
+# Istanbul coverage
+coverage/
+
+# JSDoc3 docs
+docs/
+
+# Build artifacts
+out/

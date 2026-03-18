@@ -1,0 +1,94 @@
+<div id="assignment_show" class="assignment content_underline_links">
+    <!--Student View-->
+    <div class="assignment-title">
+      <div class="title-content">
+        <h1 class="title">
+          Assignment 2 - Working with Graphs
+        </h1>
+      </div>
+      <div class="assignment-buttons">
+        
+
+        
+      </div>
+    </div>
+    
+<ul class="student-assignment-overview">
+  <li>
+    <span class="title">Due</span>
+    <span class="value">
+          <span class="date_text">
+                <span class="display_date">Oct 31</span> by 
+                <span class="display_time">11:59pm</span>
+          </span>
+        </span>
+  </li>
+  <li>
+    <span class="title">Points</span>
+    <span class="value">100</span>
+  </li>
+    <li>
+      <span class="title">Submitting</span>
+      <span class="value">a file upload</span>
+    </li>
+  
+  <li>
+    <span class="title">Available</span>
+    <span class="value">
+        until Nov 9 at 11:59pm
+    </span>
+  </li>
+
+  <div class="clear"></div>
+</ul>
+
+  <div class="clear"></div>
+
+    This assignment was locked Nov 9 at 11:59pm.
+
+  <div class="clear"></div>
+
+  <div class="description user_content student-version enhanced"><h2><strong><span style="text-decoration: underline;">Problem 1: 40 marks</span></strong></h2>
+<p><a title="Unit 2: State Space Games" href="/courses/44990/modules/293551" data-api-endpoint="https://mycanvas.mohawkcollege.ca/api/v1/courses/44990/modules/293551" data-api-returntype="Module">In class we explored the river crossing problem</a> involving the farmer, cabbage, goat, and wolf.&nbsp; We saw how a recursive state space exploration could find a solution to the problem.</p>
+<p>Solve this problem using a Java, Python, C/C++/C#, or Javascript/HTML5 program.</p>
+<p>8 people are along the shoreline with a single, small boat to help them all cross.&nbsp; There is a mother and a father, their 2 sons, their 2 daughters, and also a police officer and a criminal.&nbsp; Move all of the people from one short to the other while obeying the constraints.&nbsp; Assume all people start together on one shore and that the other shore is initially empty.</p>
+<ol>
+<li>The boat can only carry 2 people at a time, and cannot be moved from one shore to the other while empty.</li>
+<li>Only the adults who are not in handcuffs can row the boat: the father, mother, and police officer.</li>
+<li>Either boy, or the boys together are too much of a handful for the mother to handle if the father isn't present.</li>
+<li>Either girl, or the girls together are too much of a handful for the father to handle if the mother isn't present.</li>
+<li>The criminal cannot be left alone with the family members unless the police officer is present.</li>
+</ol>
+<p><span style="text-decoration: underline;"><strong>Bonus :</strong></span> +20 - Dynamically create a graphical representation of the puzzle's solution as it is being solved.&nbsp; Bonus will be awarded based on appeal and generality (pre-coded, fixed representations will be awarded 0, I can draw a png file too).</p>
+<p>&nbsp;</p>
+<h2><strong><span style="text-decoration: underline;">Problem 2: 60 marks</span></strong></h2>
+<p>Creating a Tic Tac Toe AI whose goal is to never lose a game. For this assignment you are required to work from<a class="instructure_file_link" title="tictactoe_starter_201935000.zip" href="/courses/44990/files/6361679/download?wrap=1" target="_blank" data-api-endpoint="https://mycanvas.mohawkcollege.ca/api/v1/courses/44990/files/6361679" data-api-returntype="File"> the sample code provided</a>, or a direct port of this code produced by you in Python, C/C++/C#, or Javascript/HTML5</p>
+<p>The use of other starter code or external minimax or optimization libraries is not permitted. NumPy is explicitly permitted. The reason for this prohibition is simple –this is a well understood problem and code to solve it does exist on the internet. To gain insight into how this works you need to experience it yourself.</p>
+<h3><strong><span style="text-decoration: underline;">Part 1 - State Space Reduction(50%)</span></strong></h3>
+<p>As demonstrated in class the initial state space of the Tic Tac Toe game is a tree with around 1M nodes.</p>
+<p>We could work with this tree however, we also demonstrated that we could remove about 400,000 nodes simply by eliminating “unreachable states” – those boards that appear after the game is won or lost. Since these nodes appear further down the tree, we save a lot of searching if we can avoid creating unnecessary branches. We also recognized that there are duplicated branches because we produce the same board on more than one path. We saw that the board whose top line is XOX can be created by placing an X on the board as XO_ or by placing an X on the board as _OX.&nbsp; We saw that due to the lack of backtracking it didn't matter what the prior state was, only the current one.</p>
+<p>The tree we created in class is not optimized in any way to be friendly to searching so we end up having to search a lot of nodes that are clearly not even on the same branch of the tree. Your job is to create a new data structure to organize our TicTacToeNodes that can be searched in constant time, that is, O(1). This new structure must retain the structure of the game so that given any particular board you can suggest what moves are available without having to regenerate them every step, rather they will be available in the node.children ArrayList. Your data structure must not include duplicate boards, thus the total number of nodes you create in this structure should be 5,478, though you will of course have many more references stored.</p>
+<p>Demonstrate that your new structure works by creating an interactive Tic Tac Toe game. Randomly choose the first player –human or computer. &nbsp;Human moves should be validated to be to empty spots. For the computer’s moves you may pick any of the children at random – no intelligence is required at this step. At each step clearly output the available boards (children) and the current board before prompting for input. &nbsp;This can be done graphically, for example using JavaFX),or in text mode.</p>
+<h3><span style="text-decoration: underline;"><strong>Part 2 - Minimax (50%)</strong></span></h3>
+<p>Create a second copy of your solution from step 1 as the starting point for step 2.</p>
+<p>Implement the minimax algorithm as discussed in class for scoring your data structure. As a reminder, the rules for scoring are as follows:</p>
+<ol>
+<li>If we are on a leaf node and X has won the game assign a score of 100 – depth.</li>
+<li>If we are on a leaf node and O haswon the game assign a score of -100+ depth.</li>
+<li>If we are on a leaf node and the game is a draw assign a score of 0.</li>
+</ol>
+<p>As we climb back up the tree we return the maximum positive score if it is X’s turn, and the negative score closest to 0 if it is O’s turn.</p>
+<p>Note that during game play you no longer have to traverse the entire tree, you only need to find the current board you are on and look at the children according to whose turn it is to choose your next move. It is not required that your solution be unbeatable to achieve a high grade, but a perfectly functioning AI will have this property.</p>
+<p><span style="text-decoration: underline;"><strong>Bonus :</strong></span> +10 Modify your data structure generation code to be sensitive to rotations and reflections. &nbsp;That is, you will have 3 starting nodes, corner, center, middle of row/column, instead of 9. Use a copy of your completed part 2 as your starter code. If done correctly you will arrive at a data structure with exactly 765 nodes. Confirm this structure still optimally plays Tic-Tac-Toe in your AI.</p>
+<p><span style="text-decoration: underline;"><strong>Bonus:</strong></span> +20&nbsp; Graphically represent your tic-tac-toe game space from within your program as the players choose their moves.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>Submit your source code files for all parts, 1 per folder, though the entire project is not desired.&nbsp; Late assignments will be penalized 25% for up to 24 hours late, 50% for up to 48 hours late, and 100% beyond that.</p></div>
+
+
+  <div style="display: none;">
+    <span class="timestamp">1604203199</span>
+    <span class="due_date_string">10/31/2020</span>
+    <span class="due_time_string">11:59pm</span>
+  </div>
+</div>

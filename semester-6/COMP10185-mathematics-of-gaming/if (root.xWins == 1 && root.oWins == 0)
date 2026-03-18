@@ -1,0 +1,7 @@
+        if (root.xWins == 1 && root.oWins == 0) {
+            root.minimaxScore = 100 - root.depth;
+        } else if (root.xWins == 0 && root.oWins == 1) {
+            root.minimaxScore = -100 + root.depth;
+        } else if (root.xWins == 0 && root.oWins == 0) {
+            root.minimaxScore = 0;
+        }

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Project - Man Vu 000801665</string>
+    <string name="title">Title</string>
+    <string name="year">Year</string>
+    <string name="cast">Cast</string>
+    <string name="plot">Plot</string>
+    <string name="search">Search</string>
+    <string name="save">Save</string>
+    <string name="movie_saved">Movie has been saved.</string>
+    <string name="movie_title_and_year_must_be_filled_in">Movie Title and Year Release must be filled in</string>
+    <string name="enter_movie_title">Enter movie title</string>
+    <string name="enter_year_release">Enter year release</string>
+    <string name="movie_already_exists">Movie already exists.</string>
+    <string name="please_select_your_movie">Please select your movie</string>
+    <string name="no_movie_found">No movie has been added.</string>
+</resources>

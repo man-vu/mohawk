@@ -1,0 +1,45 @@
+let tables = $("table");
+
+let averageScore = 0
+
+for (let k = 0; k < tables.length; k++) {
+    let a = tables[k].children[0].children;
+    let b = []
+    for (let i = 0; i < a.length; i++) {
+         if (i % 2 == 1) {
+             b.push(a[i])
+         } 
+    }
+    
+    
+    let score = 50; 
+    
+    let positiveScores = ""
+    let negativeScores = ""
+
+    for (let i = 0; i < b.length; i++) {
+        for (let j = 0; j < b[i].cells.length; j++) {
+            if (b[i].cells[j].innerHTML == "✔") {
+                if ((i + 1) % 2 == 1) { // Old-numbered
+                    score += (j-1) * 2.5
+                    positiveScores += `(${j} - 1) + `
+                } else { // Even-numbered
+                    score += (j-1) * (-2.5)
+                    negativeScores += `(${j} - 1) + `
+                }
+            }
+        }
+    }
+    
+
+    console.log(positiveScores + "* 2.5")
+    console.log(negativeScores + "* (-2.5)")
+
+    console.log(score)
+    averageScore += score
+}
+averageScore /= tables.length
+
+console.log("average score: " + averageScore)
+
+

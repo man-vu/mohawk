@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sky Marketphace</title>
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- Boostrap DNS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+    integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous">
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+    integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous">
+  </script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
+    integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous">
+  </script>
+  <script src="./js/index.js"></script>
+  <script src="./js/createItem.js"></script>
+  <script src="./js/searchItem.js"></script>
+  <script src="./js/loadNewsPage.js"></script>
+</head>
+
+<body>
+  <!-- Navbar Section -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <a class="navbar-brand" href="#">Sky Marketplace</a>
+
+    <form class="form-inline my-2 my-lg-0 searchArea">
+      <input class="form-control mr-sm-2 searchTextBox" type="search" placeholder="Search" aria-label="Search">
+      <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+    </form>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mr-auto">
+        <div class="dropdown">
+          <button class="btn btn-dark dropdown-toggle" type="button" id="dropdownGenre" data-toggle="dropdown"
+            aria-haspopup="true" aria-expanded="false">
+            Category
+          </button>
+          <div class="dropdown-menu dropdown-menu-right">
+            <button class="dropdown-item" type="button">Car</button>
+            <button class="dropdown-item" type="button">Computer</button>
+            <button class="dropdown-item" type="button">Keyboard and mouse</button>
+          </div>
+        </div>
+      </ul>
+    </div>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </nav>
+
+  <div>
+    <h4>Sky Marketplace</h4>
+    <button>Add</button>
+  </div>
+
+  <!-- View Product Sections -->
+
+  <div class="container">
+    <div class="row">
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        1 of 2
+      </div>
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        2 of 2
+      </div>
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        3 of 2
+      </div>
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        4 of 2
+      </div>
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        5 of 2
+      </div>
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        6 of 2
+      </div>
+    </div>
+    <div class="row">
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        1 of 3
+      </div>
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        2 of 3
+      </div>
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        3 of 3
+      </div>
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        4 of 3
+      </div>
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        5 of 3
+      </div>
+      <div class="productBox col-lg-2 col-md-4 col-sm-6">
+        6 of 3
+      </div>
+    </div>
+  </div>
+
+  <div class="mapArea">
+
+  </div>
+</body>
+
+</html>

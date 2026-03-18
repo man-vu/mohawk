@@ -1,0 +1,747 @@
+<html>
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <title>COMP 10133 - SUS Example Survey Generator</title>
+    <style>
+        p,
+        li,
+        strong,
+        tr,
+        td,
+        table,
+        input,
+        button {
+            font-size: 24px;
+        }
+
+        h3 {
+            font-size: 32px;
+        }
+
+        h2 {
+            font-size: 40px;
+        }
+
+        h1 {
+            font-size: 52px;
+        }
+
+        .button {
+            background-color: #4CAF50;
+            /* Green */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+        }
+
+        .ques {
+            text-align: left;
+            padding-right: 100px;
+            width: 400px;
+        }
+
+        .ansbox {
+            border: 2px solid black;
+            border-collapse: collapse;
+            padding: 20px;
+            width: 85px;
+            height: 85px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 40px;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        .descbox {
+            padding: 10px;
+            width: 75px;
+            text-align: center;
+        }
+
+        .val {
+            padding: 10px;
+            padding-bottom: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>SUS Example Survey Generator</h1>
+
+    <p>Enter your student ID below to recieve a set of three example SUS surveys for UI Assignment #5. Reminder that
+        your student ID is the 9-digit number found in your CSUnix directory path (e.g. 000123123).</p> <br>
+
+    <form action="/tooltime/10133/ui/generator.php" method="post">
+        <strong>Student ID: &nbsp; </strong>
+        <input type="text" name="stid"> <br> <br>
+        <input type="submit" class="button">
+    </form>
+
+
+    <br> <br>
+
+    <hr>
+
+    <br>
+
+    <h3>SUS Survey for Particpant #1</h3>
+
+    <table>
+
+        <tbody>
+            <tr>
+                <td class="ques"></td>
+                <td class="descbox">Strongly disagree</td>
+                <td class="descbox"></td>
+                <td class="descbox"></td>
+                <td class="descbox"></td>
+                <td class="descbox">Strongly agree</td>
+            </tr>
+
+
+            <!-- Question 1 -->
+            <tr>
+                <td class="ques">1. I think I would like to use this system frequently.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 2 -->
+            <tr>
+                <td class="ques">2. I found the system unecessarily complex.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 3 -->
+            <tr>
+                <td class="ques">3. I thought the system was easy to use.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 4 -->
+            <tr>
+                <td class="ques">4. I think that I would need the support of a technical person to be able to use this
+                    system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 5 -->
+            <tr>
+                <td class="ques">5. I found the various functions in this system were well integrated.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 6 -->
+            <tr>
+                <td class="ques">6. I thought there was too much inconsistency in this system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 7 -->
+            <tr>
+                <td class="ques">7. I would imagine that most people would learn to use this system very quickly.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 8 -->
+            <tr>
+                <td class="ques">8. I found the system very cumbersome to use.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 9 -->
+            <tr>
+                <td class="ques">9. I felt very confident using the system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 10 -->
+            <tr>
+                <td class="ques">10. I needed to learn a lot of things before I could get going with this system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+        </tbody>
+    </table>
+
+    <br><br>
+
+
+    <br> <br>
+
+    <hr>
+
+    <br>
+
+    <h3>SUS Survey for Particpant #2</h3>
+
+    <table>
+
+        <tbody>
+            <tr>
+                <td class="ques"></td>
+                <td class="descbox">Strongly disagree</td>
+                <td class="descbox"></td>
+                <td class="descbox"></td>
+                <td class="descbox"></td>
+                <td class="descbox">Strongly agree</td>
+            </tr>
+
+
+            <!-- Question 1 -->
+            <tr>
+                <td class="ques">1. I think I would like to use this system frequently.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 2 -->
+            <tr>
+                <td class="ques">2. I found the system unecessarily complex.</td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 3 -->
+            <tr>
+                <td class="ques">3. I thought the system was easy to use.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 4 -->
+            <tr>
+                <td class="ques">4. I think that I would need the support of a technical person to be able to use this
+                    system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 5 -->
+            <tr>
+                <td class="ques">5. I found the various functions in this system were well integrated.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 6 -->
+            <tr>
+                <td class="ques">6. I thought there was too much inconsistency in this system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 7 -->
+            <tr>
+                <td class="ques">7. I would imagine that most people would learn to use this system very quickly.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 8 -->
+            <tr>
+                <td class="ques">8. I found the system very cumbersome to use.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 9 -->
+            <tr>
+                <td class="ques">9. I felt very confident using the system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 10 -->
+            <tr>
+                <td class="ques">10. I needed to learn a lot of things before I could get going with this system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+        </tbody>
+    </table>
+
+    <br><br>
+
+
+    <br> <br>
+
+    <hr>
+
+    <br>
+
+    <h3>SUS Survey for Particpant #3</h3>
+
+    <table>
+
+        <tbody>
+            <tr>
+                <td class="ques"></td>
+                <td class="descbox">Strongly disagree</td>
+                <td class="descbox"></td>
+                <td class="descbox"></td>
+                <td class="descbox"></td>
+                <td class="descbox">Strongly agree</td>
+            </tr>
+
+
+            <!-- Question 1 -->
+            <tr>
+                <td class="ques">1. I think I would like to use this system frequently.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 2 -->
+            <tr>
+                <td class="ques">2. I found the system unecessarily complex.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 3 -->
+            <tr>
+                <td class="ques">3. I thought the system was easy to use.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 4 -->
+            <tr>
+                <td class="ques">4. I think that I would need the support of a technical person to be able to use this
+                    system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 5 -->
+            <tr>
+                <td class="ques">5. I found the various functions in this system were well integrated.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 6 -->
+            <tr>
+                <td class="ques">6. I thought there was too much inconsistency in this system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 7 -->
+            <tr>
+                <td class="ques">7. I would imagine that most people would learn to use this system very quickly.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 8 -->
+            <tr>
+                <td class="ques">8. I found the system very cumbersome to use.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 9 -->
+            <tr>
+                <td class="ques">9. I felt very confident using the system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+                <td class="ansbox"></td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+            <!-- Question 10 -->
+            <tr>
+                <td class="ques">10. I needed to learn a lot of things before I could get going with this system.</td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox"></td>
+                <td class="ansbox">✔</td>
+            </tr>
+            <tr>
+                <td class="ques"></td>
+                <td class="val">1</td>
+                <td class="val">2</td>
+                <td class="val">3</td>
+                <td class="val">4</td>
+                <td class="val">5</td>
+            </tr>
+
+
+        </tbody>
+    </table>
+
+    <br><br>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

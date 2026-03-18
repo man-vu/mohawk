@@ -1,0 +1,20 @@
+M A B P T R F C D ,
+
+17
+D C B A M F , R P T
+D C B A M F P R , T
+D C B M F , R P A T
+D C B M F T P R , A
+T P D C F , R M B A
+T P D C F M R , A B
+T P D C , R M F A B
+T P D C F R , M A B
+D C F , R P T M A B
+D C F M R , A B P T
+D C , R M F A B P T
+D C F R , M A B P T
+D , R F C M A B P T
+D T P R , F M A B C
+T , R P D F M A B C
+T P R , F M A B C D
+, R P T F M A B C D

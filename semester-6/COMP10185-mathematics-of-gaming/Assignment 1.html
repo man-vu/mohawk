@@ -1,0 +1,143 @@
+<div id="assignment_show" class="assignment content_underline_links">
+    <!--Student View-->
+    <div class="assignment-title">
+      <div class="title-content">
+        <h1 class="title">
+          Assignment 1 - Investigating Probability
+        </h1>
+      </div>
+      <div class="assignment-buttons">
+        
+
+        
+      </div>
+    </div>
+    
+<ul class="student-assignment-overview">
+  <li>
+    <span class="title">Due</span>
+    <span class="value">
+          <span class="date_text">
+                <span class="display_date">Oct 3</span> by 
+                <span class="display_time"> 9am</span>
+          </span>
+        </span>
+  </li>
+  <li>
+    <span class="title">Points</span>
+    <span class="value">100</span>
+  </li>
+    <li>
+      <span class="title">Submitting</span>
+      <span class="value">a file upload</span>
+    </li>
+  
+  <li>
+    <span class="title">Available</span>
+    <span class="value">
+        until Oct 5 at  9am
+    </span>
+  </li>
+
+  <div class="clear"></div>
+</ul>
+
+  <div class="clear"></div>
+
+    This assignment was locked Oct 5 at  9am.
+
+  <div class="clear"></div>
+
+  <div class="description user_content student-version enhanced"><div class="Page-container">
+<div id="page-0" class="Page PageComponent">
+<div class="Draw Draw--not-drawing Draw--selection">
+<div class="TextLayer-container">
+<h1 class="textLayer" style="text-align: center;">
+<span class="textLayer--absolute">Assignment 1 </span><span class="textLayer--absolute">–</span><span class="textLayer--absolute">I</span><span class="textLayer--absolute">nvestigating </span><span class="textLayer--absolute">Probability</span>
+</h1>
+<div class="textLayer">
+<span class="textLayer--absolute">In this assignment you will be investigating probability </span><span class="textLayer--absolute">in 2 different contexts </span><span class="textLayer--absolute">– </span><span class="textLayer--absolute">within </span><span class="textLayer--absolute">the </span><span class="textLayer--absolute">Monty Hall problem and within the game of Yahtzee. </span>
+</div>
+<div class="textLayer">
+<span class="textLayer--absolute">You will be required to </span><span class="textLayer--absolute">either </span><span class="textLayer--absolute">pro</span><span class="textLayer--absolute">duce </span><span class="textLayer--absolute">Monte Carlo simulations </span><span class="textLayer--absolute">or produce analytical proofs </span><span class="textLayer--absolute">to support you</span><span class="textLayer--absolute">r answers within each </span><span class="textLayer--absolute">problem.</span>
+</div>
+<div class="textLayer">
+<span class="textLayer--absolute">For this assignment you must produce solutions </span><span class="textLayer--absolute">either </span><span class="textLayer--absolute">in Java</span><span class="textLayer--absolute">, Javascript, C/C++ or </span><span class="textLayer--absolute">Python unless you </span><span class="textLayer--absolute">obtain prior written approval of the instructor.</span>
+</div>
+<div class="textLayer">
+<span class="textLayer--absolute">Bonuses are available to increase your grade </span><span class="textLayer--absolute">beyond 100%</span>
+</div>
+<h2 class="textLayer">
+<span class="textLayer--absolute">Question 1: </span><span class="textLayer--absolute">The Monty Hall Problem</span><span class="textLayer--absolute">(25%)</span>
+</h2>
+<p class="textLayer"><span class="textLayer--absolute">As introduced in the videos in <a title="Unit 1: Dice Games" href="/courses/44990/modules/293549" data-api-endpoint="https://mycanvas.mohawkcollege.ca/api/v1/courses/44990/modules/293549" data-api-returntype="Module">Unit 1: Dice Games</a>, </span><span class="textLayer--absolute">the Monty </span><span class="textLayer--absolute">Hall problem is a situation in the </span><span class="textLayer--absolute">game show </span><span class="textLayer--absolute">Let</span><span class="textLayer--absolute">’</span><span class="textLayer--absolute">s Make </span><span class="textLayer--absolute">A Deal </span><span class="textLayer--absolute">where the contestant is given the option of picking 1 of 3 doors. </span><span class="textLayer--absolute">The host, Monty Hall, would then open one of the </span><span class="textLayer--absolute">remaining doors, revealing one of the losing </span><span class="textLayer--absolute">option. The </span><span class="textLayer--absolute">contestant would then be given </span><span class="textLayer--absolute">the </span><span class="textLayer--absolute">choice of keeping the door that they originally </span><span class="textLayer--absolute">chose or switching to the other, unrevealed door.</span></p>
+<p class="textLayer"><span class="textLayer--absolute">Investigate </span><span class="textLayer--absolute">the </span><span class="textLayer--absolute">conjecture that it is </span><span class="textLayer--absolute">always </span><span class="textLayer--absolute">best to switch doors by p</span><span class="textLayer--absolute">roducing&nbsp; Monte Carlo simulations that simulate each of the following:</span></p>
+<ul>
+<li class="textLayer"><span class="textLayer--absolute">100 doors, where 1 is chosen and 98 are revealed</span></li>
+<li class="textLayer">
+<span class="textLayer--absolute">10 doors, where 1 is chosen an</span><span class="textLayer--absolute">d </span><span class="textLayer--absolute">8 are revealed</span>
+</li>
+<li class="textLayer">
+<span class="textLayer--absolute">x doors, where 1 is chosen and (x-2) are</span><span class="textLayer--absolute"> revealed, where x is the last digit of your student number</span>
+</li>
+</ul>
+<p><span class="textLayer--absolute">Do this by creating an array of booleans, or an array of door objects with states open and closed, or by any manner you wish, however, it is important that you simulate the situation accurately.&nbsp; There should be a state where all the doors are closed and one is chosen at random to be the winner.&nbsp; A state where one of the doors is chosen at random representing the contestant's choice.&nbsp; A state where all the doors except the chosen door and 1 other at are open - note that you cannot open the winning door in this phase.&nbsp; A counter that tracks whether the contestant wins if they switch doors.</span></p>
+<p>Run each simulation 1,000,000 times.&nbsp; What is the final probability for each scenario?</p>
+<p><span class="textLayer--absolute">For </span><span class="textLayer--absolute">reference, here </span><span class="textLayer--absolute">are </span><span class="textLayer--absolute">clip</span><span class="textLayer--absolute">s </span><span class="textLayer--absolute">of the </span><span class="textLayer--absolute">“</span><span class="textLayer--absolute">Big Deal of the Day</span><span class="textLayer--absolute">” that contains the Monte Hall problem in action:&nbsp; &nbsp; <a class="instructure_file_link inline_disabled external" href="https://www.youtube.com/watch?v=T5QYTrDReTo" target="_blank" rel="noreferrer noopener"><span>Big Deal 1</span><span aria-hidden="true" class="ui-icon ui-icon-extlink ui-icon-inline" title="Links to an external site."></span><span class="screenreader-only">&nbsp;(Links to an external site.)</span></a> &nbsp;&nbsp; </span><span class="textLayer--absolute"><a class="instructure_file_link inline_disabled external" href="https://www.youtube.com/watch?v=hQpbsD5IueA&amp;t=19m" target="_blank" rel="noreferrer noopener"><span>Big Deal 2</span><span aria-hidden="true" class="ui-icon ui-icon-extlink ui-icon-inline" title="Links to an external site."></span><span class="screenreader-only">&nbsp;(Links to an external site.)</span></a></span></p>
+<p><span class="textLayer--absolute">You must submit your working code and include a write up with the details of the results of your </span><span class="textLayer--absolute">simulations.</span></p>
+<p>&nbsp;</p>
+</div>
+<div class="PDFAnnotationLayer-container">
+<div class="annotationLayer">
+<section class="linkAnnotation" data-annotation-id="37R"><a title="https://www.youtube.com/watch?v=T5QYTrDReTo" href="https://www.youtube.com/watch?v=T5QYTrDReTo" target="_blank" class="external youtubed" rel="noreferrer noopener"><span></span><span aria-hidden="true" class="ui-icon ui-icon-extlink ui-icon-inline" title="Links to an external site."></span><span class="screenreader-only">&nbsp;(Links to an external site.)</span></a><a href="https://www.youtube.com/watch?v=T5QYTrDReTo" class="youtubed">
+        <img src="/images/play_overlay.png" class="media_comment_thumbnail" style="background-image: url(//img.youtube.com/vi/T5QYTrDReTo/2.jpg)" alt="">
+      </a></section>
+<section class="linkAnnotation" data-annotation-id="38R"><a title="https://www.youtube.com/watch?v=hQpbsD5IueA&amp;t=19m" href="https://www.youtube.com/watch?v=hQpbsD5IueA&amp;t=19m" target="_blank" class="external youtubed" rel="noreferrer noopener"><span></span><span aria-hidden="true" class="ui-icon ui-icon-extlink ui-icon-inline" title="Links to an external site."></span><span class="screenreader-only">&nbsp;(Links to an external site.)</span></a><a href="https://www.youtube.com/watch?v=hQpbsD5IueA&amp;t=19m" class="youtubed">
+        <img src="/images/play_overlay.png" class="media_comment_thumbnail" style="background-image: url(//img.youtube.com/vi/hQpbsD5IueA/2.jpg)" alt="">
+      </a></section>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="Page-container">
+<div id="page-1" class="Page PageComponent">
+<div class="Draw Draw--not-drawing Draw--selection">
+<div class="TextLayer-container">
+<h2 class="textLayer">
+<span class="textLayer--absolute">2.</span><span class="textLayer--absolute">Yahtzee Strategy</span><span class="textLayer--absolute">(75%)</span>
+</h2>
+<div class="textLayer">
+<span class="textLayer--absolute">Download the <a class="instructure_file_link" title="YahtzeeSimulator 202035002.zip" href="/courses/44990/files/6460815/preview" target="_blank" data-api-endpoint="https://mycanvas.mohawkcollege.ca/api/v1/courses/44990/files/6460815" data-api-returntype="File">Yahtzee simulator</a> and create a Yahtzee strategy that is capable of scoring at least 150 points </span><span class="textLayer--absolute">at least </span><span class="textLayer--absolute">98% of t</span><span class="textLayer--absolute">he time </span><span class="textLayer--absolute">and 200 points at as often as possible.</span>
+</div>
+<div class="textLayer">
+<span class="textLayer--absolute">State the strategy clearly in your report.&nbsp; </span><span class="textLayer--absolute">E</span><span class="textLayer--absolute">xplain your strategy using the presented </span><span class="textLayer--absolute">course </span><span class="textLayer--absolute">topics</span><span class="textLayer--absolute">.&nbsp; Your strategy must include at least one </span><span class="textLayer--absolute">Markov Chain style </span><span class="textLayer--absolute">diagram </span><span class="textLayer--absolute">that justifies </span><span class="textLayer--absolute">a</span><span class="textLayer--absolute">n </span><span class="textLayer--absolute">interesting decision making </span><span class="textLayer--absolute">action of your strategy </span><span class="textLayer--absolute">but should probably include more than just 1</span><span class="textLayer--absolute">. </span>
+</div>
+<div class="textLayer">
+<span class="textLayer--absolute">Probabilities presented in the course slides make be used </span><span class="textLayer--absolute">without justification or reference, but any other probabilities </span><span class="textLayer--absolute">used </span><span class="textLayer--absolute">should be explained.</span>
+</div>
+<div class="textLayer">
+<span class="textLayer--absolute">Please note that hand waving or imprecise arguments will ga</span><span class="textLayer--absolute">in no credit </span><span class="textLayer--absolute">–</span><span class="textLayer--absolute">the important aspects </span><span class="textLayer--absolute">are expected to be justified with mathematical argument.</span>
+</div>
+<div class="textLayer">
+<span class="textLayer--absolute">Test your strategy in a Monte Ca</span><span class="textLayer--absolute">rlo simulation using at least 1 million iterations.</span>
+</div>
+<div class="textLayer"><span class="textLayer--absolute"><span style="text-decoration: underline;"><strong>Note:</strong></span> It is possible to create such a strategy with no explanation, for example through trial and error or through google research. Any submissions that do not include a robust explanation will be graded 0 regardless of the simulation results.</span></div>
+<div class="textLayer">
+<span class="textLayer--absolute">Grading </span><span class="textLayer--absolute">Strategy explanation </span><span class="textLayer--absolute">50</span><span class="textLayer--absolute">%</span>
+</div>
+<div class="textLayer"><span class="textLayer--absolute">Simulation code/Proof of results 50%</span></div>
+<div class="textLayer"><span class="textLayer--absolute">Bonus structure: The top 10 students with the highest percentage of scoring over 200 will receive an additional 25% to their assignment grade.&nbsp; Additional bonuses may be awarded for demonstrating bugs in the simulator.</span></div>
+<div class="textLayer"><span class="textLayer--absolute">You may wish to use the Monte Carlo Histogram program I demonstrated, it is linked <a class="instructure_file_link" title="MonteCarloDemonstration2.java" href="/courses/44990/files/6460789/preview" target="_blank" data-api-endpoint="https://mycanvas.mohawkcollege.ca/api/v1/courses/44990/files/6460789" data-api-returntype="File">here</a>.</span></div>
+</div>
+</div>
+</div>
+</div></div>
+
+
+  <div style="display: none;">
+    <span class="timestamp">1601730000</span>
+    <span class="due_date_string">10/03/2020</span>
+    <span class="due_time_string">09:00am</span>
+  </div>
+</div>

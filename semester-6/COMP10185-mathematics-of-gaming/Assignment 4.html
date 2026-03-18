@@ -1,0 +1,116 @@
+<div id="assignment_show" class="assignment content_underline_links">
+    <!--Student View-->
+    <div class="assignment-title">
+      <div class="title-content">
+        <h1 class="title">
+          Assignment 4 - The Travelling Salesperson
+        </h1>
+      </div>
+      <div class="assignment-buttons">
+        
+
+        
+      </div>
+    </div>
+    
+<ul class="student-assignment-overview">
+  <li>
+    <span class="title">Due</span>
+    <span class="value">
+          <span class="date_text">
+                <span class="display_date">Dec 9</span> by 
+                <span class="display_time">11:59pm</span>
+          </span>
+        </span>
+  </li>
+  <li>
+    <span class="title">Points</span>
+    <span class="value">100</span>
+  </li>
+    <li>
+      <span class="title">Submitting</span>
+      <span class="value">a file upload</span>
+    </li>
+  
+  <li>
+    <span class="title">Available</span>
+    <span class="value">
+        until Dec 11 at 11:59pm
+    </span>
+  </li>
+
+  <div class="clear"></div>
+</ul>
+
+  <div class="clear"></div>
+
+    This assignment was locked Dec 11 at 11:59pm.
+
+  <div class="clear"></div>
+
+  <div class="description user_content student-version enhanced"><p>In the game the Realms of Despair, the immortal community will often create quests for the players to engage with.&nbsp; One of these kinds of quests involves visiting a number of different locations within the game and collecting some McGuffin to advance the overall completion of the quest.&nbsp; It might require you to visit 8 leprechauns and collect lucky charms, or 5 candy vendors, or whatever their imaginations come up with. Sometimes the prizes, or at a minimum the bragging rights depend on how quickly you can complete the quest.</p>
+<p>There is just one snag. Out of more than 100 areas, you have no clue which 5, or 8, or however many actually contain the quest assistant that you're looking for. In the worst case you're stuck visiting them all. I've reduced our problem down to 10 cities so that it will run quickly.</p>
+<p>Features that makes this a Travelling Salesperson problem is that you may collect the items in any order, there is no dependence, and a requirement that you must start and end at the same home location gives us the formulation for a TSP.</p>
+<p><span style="text-decoration: underline;"><strong>Part A:</strong></span></p>
+<p>Using the <span class="instructure_file_holder link_holder"><a class="instructure_file_link" title="TSP 202035.xlsx" href="/files/7574827?wrap=1" target="_blank">attached matrix</a><a class="file_preview_link" aria-hidden="true" href="/files/7574827?wrap=1" title="Preview the document" style="padding-left: 5px;"><img src="/images/preview.png" alt="Preview the document"></a></span> which represents distances from one area to another area <a class="instructure_file_link inline_disabled external" href="https://www.geeksforgeeks.org/traveling-salesman-problem-tsp-implementation/?ref=lbp" target="_blank" rel="noreferrer noopener"><span>use this naïve TSP code</span><span aria-hidden="true" class="ui-icon ui-icon-extlink ui-icon-inline" title="Links to an external site."></span><span class="screenreader-only">&nbsp;(Links to an external site.)</span></a> to demonstrate the optimal path through the quest.&nbsp; Modify the code so that you can report both the optimal value and the pathway.</p>
+<p>To permute this a bit you will all have differing "home" cities based on the last digit of your student number.</p>
+<table style="border-collapse: collapse; width: 33.6392%; height: 290px; margin-left: auto; margin-right: auto;" border="3">
+<tbody>
+<tr style="height: 26px;">
+<td style="width: 24.0678%; text-align: center; height: 26px;"><span style="text-decoration: underline;"><strong>Last Digit of Student Number</strong></span></td>
+<td style="width: 18.9047%; text-align: center; height: 26px;"><span style="text-decoration: underline;"><strong>Home Base</strong></span></td>
+</tr>
+<tr style="height: 26px;">
+<td style="width: 24.0678%; text-align: center; height: 26px;">0</td>
+<td style="width: 18.9047%; height: 26px;" width="200">Abattoir Asylum</td>
+</tr>
+<tr style="height: 26px;">
+<td style="width: 24.0678%; text-align: center; height: 26px;">1</td>
+<td style="width: 18.9047%; height: 26px;">The Ancient City of Aurora</td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 24.0678%; text-align: center; height: 24px;">2</td>
+<td style="width: 18.9047%; height: 24px;">The Astral Plane</td>
+</tr>
+<tr style="height: 26px;">
+<td style="width: 24.0678%; text-align: center; height: 26px;">3</td>
+<td style="width: 18.9047%; height: 26px;">Barren Peaks of Tahjliera</td>
+</tr>
+<tr style="height: 26px;">
+<td style="width: 24.0678%; text-align: center; height: 26px;">4</td>
+<td style="width: 18.9047%; height: 26px;">Barrik's Keep</td>
+</tr>
+<tr style="height: 32px;">
+<td style="width: 24.0678%; text-align: center; height: 32px;">5</td>
+<td style="width: 18.9047%; height: 32px;">The City of Salburg</td>
+</tr>
+<tr style="height: 26px;">
+<td style="width: 24.0678%; text-align: center; height: 26px;">6</td>
+<td style="width: 18.9047%; height: 26px;">D'Morian's Lands</td>
+</tr>
+<tr style="height: 26px;">
+<td style="width: 24.0678%; text-align: center; height: 26px;">7</td>
+<td style="width: 18.9047%; height: 26px;">Daichaal</td>
+</tr>
+<tr style="height: 26px;">
+<td style="width: 24.0678%; text-align: center; height: 26px;">8</td>
+<td style="width: 18.9047%; height: 26px;">Darkhaven</td>
+</tr>
+<tr style="height: 26px;">
+<td style="width: 24.0678%; text-align: center; height: 26px;">9</td>
+<td style="width: 18.9047%; height: 26px;">Dragon's Pass</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<p><strong><u>Part B</u></strong></p>
+<p>Add a mechanic to check if there is a quest mob in a location when you visit it.&nbsp; Do this with an 4/10 probability that decreases as quest mobs are found or areas are checked (3/9, 2/8, 2/7, etc). Once you have found your 4 mobs immediately end your tour and return to the home city. Print the tour you actually took.&nbsp; Compute the tour ONLY for the 4 locations that contained quest mobs.&nbsp; State the costs for each.&nbsp; With the above data this will provide some sort of measure of the most, least, and random average path costs. This will be wildly inaccurate for only 1 sample but we'll live with that for today. Show both the minimum weights and the actual routes.</p>
+<div style="display: none;" data-item-id="null">&nbsp;</div></div>
+
+
+  <div style="display: none;">
+    <span class="timestamp">1607576399</span>
+    <span class="due_date_string">12/09/2020</span>
+    <span class="due_time_string">11:59pm</span>
+  </div>
+</div>

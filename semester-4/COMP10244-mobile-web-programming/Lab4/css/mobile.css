@@ -1,0 +1,57 @@
+@media screen and (max-width: 600px) {
+    #colAd {
+        display: none;
+    }
+    
+    #menu .active a {
+        background: green;
+    }
+
+    #content {
+        background: #fff;
+    }
+    
+    #colContent, #colSidebar{
+        width: 100%;
+    }
+    
+    #menu {
+        background: green;
+        display: inline-table;
+        
+    }
+
+    #menu ul {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #menu li {
+        align-self: stretch;
+        text-align: center;
+    }
+
+    #menu li a {
+        float:none;
+    }
+    
+    #footer *{
+        font-size: large;
+    }
+
+    #header h1 {
+        padding: 53px 0 0 20px;
+    }
+
+    #header {
+        display: table;
+        font-weight: bolder;
+        text-transform: lowercase;
+        height: 100px;
+    }
+
+    h2 {
+        text-decoration: underline;
+        text-decoration-color: green;
+    }
+}

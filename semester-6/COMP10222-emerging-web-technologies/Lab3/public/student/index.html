@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student's Page</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
+    integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <form id="select-name">
+    <label for="student-name">Student Name: </label>
+    <input type="text" name="student-name" id="student-name" required minlength="4" maxlength="10">
+    <input type="submit" value="Submit" class="btn btn-primary">
+  </form>
+
+  <div id="main">
+    <div id="waiting">
+      <h1>Waiting for a question...</h1>
+    </div>
+    <div id="statistics">
+      <div id="personal-statistics">
+        
+      </div>
+      <div id="class-statistics">
+        <table class="table-styling">
+          <thead>
+            <tr>
+              <td>Student</td>
+              <td>Cummulative Score</td>
+            </tr>
+          </thead>
+          <tbody id="table-statistics-content">
+            
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div id="countdown-timer"></div>
+    <div style="display: none;" id="multiple-choice">
+        <h2 id="multiple-question-text"></h2>
+        <div id="options"></div>
+        <input id="submit-answer" type="button" value="Submit" name="Submit" class="btn btn-primary">
+    </div>
+    <div style="display: none;" id="matching">
+      <table class="table-styling">
+        <thead>
+          <tr>
+            <td>Column A</td>
+            <td>Column B</td>
+          </tr>
+        </thead>
+        <tbody id="matching-options-content">
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="../socket.io/socket.io.js"></script>
+  <script src="https://code.jquery.com/jquery-1.11.1.js"></script>
+  <script src="./js/index.js"></script>
+  <script src="./js/utils.js"></script>
+  <script src="./js/events.js"></script>
+</body>
+
+</html>

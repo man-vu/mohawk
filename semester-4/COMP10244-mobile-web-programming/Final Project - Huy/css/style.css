@@ -1,0 +1,20 @@
+.searchArea{
+    margin: 0 25%;
+}
+
+.row{
+    margin: 50px 0;
+}
+
+.productBox{
+    border: 1px solid black;
+    height: 150px;
+    text-align: center;
+}
+
+.mapArea{
+    border: 1px solid black;
+    margin: auto;
+    width: 95%;
+    height: 250px;
+}

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Lab 7 - Man Vu 000801665</string>
+    <string name="database_example">Database Example</string>
+    <string name="add_product">Add Product</string>
+    <string name="see_list">See List</string>
+    <string name="product_name">Product Name</string>
+    <string name="serial_number">Serial Number</string>
+    <string name="enter_product_name">Enter Product Name</string>
+    <string name="enter_serial_number">Enter Serial Number</string>
+
+</resources>

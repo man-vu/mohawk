@@ -1,0 +1,28 @@
+Find a web application to critique that was not discussed in the usability goals video. Answer the following questions using no more than one page of text (12px font): 
+
+- Facebook
+
+How well do you suppose the application satisfies the following usability goals? For each goal, why do you suppose this?
+- Learnability: 
+    + Yes, Facebook satisfies this goal. The reason is that modern Facebook is designed with button icons that are very predictable and easy to use, especially for the first-time users. 
+    
+    For example, in Messenger functionality on Desktop version, buttons for inserting GIF, attachment and stickers are standardized and internationalized in a way most users would understand if they have already sent SMS messages before. And even when users fail to understand the purpose of these icons, tooltips will show then they hover their mouse over these buttons.
+
+- Performance - speed:
+    + Old Facebook did not satisfy this goal because it used to take quite a bit of time to load the home page of Facebook without having taken internet speed into consideration. However, modern Facebook has witnessed a major improvement in the performance of the site, resulting in better user experience. Thus, modern Facebook satisfies this goal 
+
+    + In terms of the amount of clicks to perform an action, it takes 2-3 clicks to send a message to one person on Facebook using Messenger. 
+
+- Performance - errors
+    + Facebook Messenger fails to recognize an action to send a mesasge with an average probability of 1/100. 
+
+
+- Subjective satisfaction: 
+    + Yes, Facebook satisfies this usability goal. From my personal point of view, the fact that Facebook provides the new option for users to switch to Dark Theme while maintaining the aesthetics aspects of the site has made my life easier when the site. 
+
+- Trustability: 
+    + No, Facebook does not satisfy this usability goal due to the fact that concerns have been raised about Facebook leaking user data, leading to many Facebook's scandals. 
+
+What design trade-offs do you think were made when designing the application? What design goals were traded-off with one another?
+    + I think design trade-offs are between performance speed and error, and between learnability and performance speed
+    + The more sophisticated UI design in terms of aesthetics aspects was, the higher probability of errors occurring to users and the application misunderstanding users was

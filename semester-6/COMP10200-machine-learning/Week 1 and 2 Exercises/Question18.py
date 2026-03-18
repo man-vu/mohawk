@@ -1,0 +1,1 @@
+def Merge(dict1, dict2):    return { **dict1, **dict2 } dictionary1 = { "a": 1, "b": 2}dictionary2 = { "a": 3, "b": 2, "c": 4}dictionary3 = Merge(dictionary1, dictionary2)print(dictionary3)

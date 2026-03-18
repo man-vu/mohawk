@@ -1,0 +1,9 @@
+Create a wireframe / mockup of a search results page for a web search engine. At a minimum the wireframe should contain:
+
+A list of webpage search results
+An area for advertsiments (text and/or images)
+A search engine logo
+A textbox to enter a new search term
+It should be clear what is what in your wireframe. Make your own reasonable design, do not just exactly copy the layout of Google, Bing, Yahoo, or any other search engine. Your wireframe should only take up one page, an 8x11 page in landscape orientation.
+
+To create your wireframe, you can use free web or desktop-based wireframing tools such as wireframe.cc or Pencil, free image manipulation programs such as Inkscape or GIMP, or you can use HTML/CSS/JavaScript to mockup the page (without actually implementing the expected functionality).

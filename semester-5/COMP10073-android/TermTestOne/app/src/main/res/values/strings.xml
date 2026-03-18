@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Test One - Man Vu 000801665</string>
+    <string name="one_button_counter">One Button Counter</string>
+    <string name="reset">Reset</string>
+    <string name="start">Start</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="default_output_value">0</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string-array name="spinner_options_array">
+        <item>Add 1</item>
+        <item>Add 2</item>
+        <item>Sub 1</item>
+        <item>Sub 2</item>
+    </string-array>
+</resources>
